@@ -1,0 +1,28 @@
+{
+  "id": "mce:java-1.20.1-fabric-ecologics-2.2.2",
+  "minecraft": "1.20.1",
+  "loader": "0.16.10",
+  "mods": {
+    "ecologics": "2.2.2",
+    "fabric-api": "0.92.6+1.20.1",
+    "fabric-gametest-api-v1": "1.2.13+1802ada577",
+    "cloth-config": "11.1.106",
+    "cloth-basic-math": "0.6.1"
+  },
+  "artifacts": [
+    {
+      "file": "ecologics-fabric-1.20.1-2.2.2.jar",
+      "release": "https://modrinth.com/mod/ecologics/version/1CHAex8J",
+      "download": "https://cdn.modrinth.com/data/NCKpPR0Z/versions/1CHAex8J/ecologics-fabric-1.20.1-2.2.2.jar",
+      "bytes": 2812642,
+      "sha512": "c964935d01e3e8692a09160dc763e0a9532581f5f7fce6e6fa675d46c99026ada5948e5196b406762475638fcb64b9c97ecdd6617668edb3b58feca4a0560907"
+    },
+    {
+      "file": "fabric-api-0.92.6+1.20.1.jar",
+      "release": "https://modrinth.com/mod/fabric-api/version/UapVHwiP",
+      "download": "https://cdn.modrinth.com/data/P7dR8mSH/versions/UapVHwiP/fabric-api-0.92.6%2B1.20.1.jar",
+      "bytes": 2107873,
+      "sha512": "2bd2ed0cee22305b7ff49597c103a57c8fbe5f64be54a906796d48b589862626c951ff4cbf5cb1ed764a4d6479d69c3077594e693b7a291240eeea2bb3132b0c"
+    }
+  ]
+}

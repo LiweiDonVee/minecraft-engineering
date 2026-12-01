@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.litematic binary
+/evidence/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol

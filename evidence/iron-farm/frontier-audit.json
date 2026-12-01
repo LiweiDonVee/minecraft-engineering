@@ -1,0 +1,173 @@
+{
+  "profile": "java-1.20.1",
+  "iron_measure": "net outlet receipt over 72,000 game ticks",
+  "method": "candidate minimum vs each control maximum among operational repeats",
+  "scores": {
+    "band-slim-catch": {
+      "iron": 342,
+      "horizontal_area": 72,
+      "placements": 340,
+      "operational_repeats": 4,
+      "trials": [
+        {
+          "run": "iron-farm-collector-iteration",
+          "trial": "band-slim-catch-0",
+          "iron": 355,
+          "operational": true
+        },
+        {
+          "run": "iron-farm-collector-iteration",
+          "trial": "band-slim-catch-1",
+          "iron": 342,
+          "operational": true
+        },
+        {
+          "run": "iron-farm",
+          "trial": "band-slim-catch-0",
+          "iron": 350,
+          "operational": true
+        },
+        {
+          "run": "iron-farm",
+          "trial": "band-slim-catch-1",
+          "iron": 365,
+          "operational": true
+        }
+      ]
+    },
+    "rays": {
+      "iron": 297,
+      "horizontal_area": 30,
+      "placements": 30,
+      "operational_repeats": 5,
+      "trials": [
+        {
+          "run": "iron-farm-before-collector",
+          "trial": "rays-0",
+          "iron": 275,
+          "operational": true
+        },
+        {
+          "run": "iron-farm-before-collector",
+          "trial": "rays-1",
+          "iron": 297,
+          "operational": true
+        },
+        {
+          "run": "iron-farm-collector-iteration",
+          "trial": "rays-0",
+          "iron": 284,
+          "operational": true
+        },
+        {
+          "run": "iron-farm-collector-iteration",
+          "trial": "rays-1",
+          "iron": 289,
+          "operational": true
+        },
+        {
+          "run": "iron-farm",
+          "trial": "rays-0",
+          "iron": 0,
+          "operational": false
+        },
+        {
+          "run": "iron-farm",
+          "trial": "rays-1",
+          "iron": 285,
+          "operational": true
+        }
+      ]
+    },
+    "jux": {
+      "iron": 39,
+      "horizontal_area": 98,
+      "placements": 269,
+      "operational_repeats": 6,
+      "trials": [
+        {
+          "run": "iron-farm-before-collector",
+          "trial": "jux-0",
+          "iron": 38,
+          "operational": true
+        },
+        {
+          "run": "iron-farm-before-collector",
+          "trial": "jux-1",
+          "iron": 20,
+          "operational": true
+        },
+        {
+          "run": "iron-farm-collector-iteration",
+          "trial": "jux-0",
+          "iron": 24,
+          "operational": true
+        },
+        {
+          "run": "iron-farm-collector-iteration",
+          "trial": "jux-1",
+          "iron": 39,
+          "operational": true
+        },
+        {
+          "run": "iron-farm",
+          "trial": "jux-0",
+          "iron": 24,
+          "operational": true
+        },
+        {
+          "run": "iron-farm",
+          "trial": "jux-1",
+          "iron": 20,
+          "operational": true
+        }
+      ]
+    },
+    "bigbooty": {
+      "iron": 798,
+      "horizontal_area": 225,
+      "placements": 299,
+      "operational_repeats": 1,
+      "trials": [
+        {
+          "run": "iron-farm-before-collector",
+          "trial": "bigbooty-0",
+          "iron": 36,
+          "operational": false
+        },
+        {
+          "run": "iron-farm-before-collector",
+          "trial": "bigbooty-1",
+          "iron": 22,
+          "operational": false
+        },
+        {
+          "run": "iron-farm-collector-iteration",
+          "trial": "bigbooty-0",
+          "iron": 0,
+          "operational": false
+        },
+        {
+          "run": "iron-farm-collector-iteration",
+          "trial": "bigbooty-1",
+          "iron": 0,
+          "operational": false
+        },
+        {
+          "run": "iron-farm",
+          "trial": "bigbooty-0",
+          "iron": 412,
+          "operational": false
+        },
+        {
+          "run": "iron-farm",
+          "trial": "bigbooty-1",
+          "iron": 798,
+          "operational": true
+        }
+      ]
+    }
+  },
+  "candidate": "band-slim-catch",
+  "dominating_public_designs": []
+}

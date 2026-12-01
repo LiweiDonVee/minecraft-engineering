@@ -1,0 +1,33 @@
+{
+  "id": "java-1.20.1-forge-47.4.0-create-6.0.6-default",
+  "edition": "java",
+  "minecraft": "1.20.1",
+  "java_major": 17,
+  "loader": {
+    "name": "Forge",
+    "version": "47.4.0",
+    "universal_jar_sha1": "45e8b14d52cc0cb555c6340dcd631ef1edf68596",
+    "publication_checksum": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.0/forge-1.20.1-47.4.0-universal.jar.sha1"
+  },
+  "create": {
+    "version": "6.0.6",
+    "source_commit": "338bfa0aec952fa51656e8f61bd621ca9b3b2e00",
+    "artifact": "create-1.20.1-6.0.6.jar",
+    "artifact_size_bytes": 18764522,
+    "artifact_sha512": "efc7097430ff2e7fe5e54478efbefc52d0017762b59372878a03f79f4eb0446572290bf377e8aba8374f3a9932fdf1cefd4a4650a9a5f3cf6ab0ad9fd05cc30b",
+    "publication": "https://modrinth.com/mod/create/version/JjPQsQVw",
+    "release_metadata": "https://api.modrinth.com/v2/version/JjPQsQVw",
+    "bundled_libraries": {
+      "Registrate": "MC1.20-1.3.3",
+      "flywheel-forge-1.20.1": "1.0.4",
+      "mixinextras-forge": "0.4.1",
+      "Ponder-Forge-1.20.1": "1.0.80"
+    }
+  },
+  "additional_mods": [],
+  "config": {
+    "disable_stress": false,
+    "block_stress_overrides": {}
+  },
+  "scope": "Stock server settings and a single loaded, settled shaft assembly."
+}

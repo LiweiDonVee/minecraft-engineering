@@ -1,0 +1,37 @@
+{
+  "id": "create-6.0.6-straight-shaft",
+  "profile_id": "java-1.20.1-forge-47.4.0-create-6.0.6-default",
+  "block_rules": {
+    "create:hand_crank": {
+      "shaft": "opposite_facing",
+      "capacity_per_rpm": 8,
+      "active_abs_rpm": 32,
+      "sources": ["defaults", "crank_ports", "crank_activity"]
+    },
+    "create:clutch": {
+      "shaft": "axis",
+      "impact_per_rpm": 0,
+      "sources": ["defaults", "shaft_ports", "clutch_control", "clutch_transfer"]
+    },
+    "create:mechanical_press": {
+      "shaft": "facing_axis",
+      "impact_per_rpm": 8,
+      "sources": ["defaults", "press_ports", "stress_threshold"]
+    }
+  },
+  "sources": {
+    "defaults": "src/main/java/com/simibubi/create/AllBlocks.java",
+    "crank_ports": "src/main/java/com/simibubi/create/content/kinetics/crank/HandCrankBlock.java",
+    "crank_activity": "src/main/java/com/simibubi/create/content/kinetics/crank/HandCrankBlockEntity.java",
+    "shaft_ports": "src/main/java/com/simibubi/create/content/kinetics/base/AbstractEncasedShaftBlock.java",
+    "press_ports": "src/main/java/com/simibubi/create/content/kinetics/press/MechanicalPressBlock.java",
+    "clutch_control": "src/main/java/com/simibubi/create/content/kinetics/transmission/ClutchBlock.java",
+    "clutch_transfer": "src/main/java/com/simibubi/create/content/kinetics/transmission/ClutchBlockEntity.java",
+    "stress_default_on": "src/main/java/com/simibubi/create/infrastructure/config/CKinetics.java",
+    "network_sum": "src/main/java/com/simibubi/create/content/kinetics/KineticNetwork.java",
+    "stress_threshold": "src/main/java/com/simibubi/create/content/kinetics/base/KineticBlockEntity.java",
+    "shaft_adjacency": "src/main/java/com/simibubi/create/content/kinetics/RotationPropagator.java",
+    "work_surface": "src/main/java/com/simibubi/create/content/logistics/depot/DepotBehaviour.java",
+    "iron_recipe": "src/generated/resources/data/create/recipes/pressing/iron_ingot.json"
+  }
+}

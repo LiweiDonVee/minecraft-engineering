@@ -1,0 +1,13 @@
+{
+  "difficulty_id": 2,
+  "raining": false,
+  "thundering": false,
+  "gamerules": {
+    "doDaylightCycle": "true",
+    "doWeatherCycle": "false",
+    "doMobSpawning": "false",
+    "randomTickSpeed": "3",
+    "doFireTick": "true",
+    "doMobLoot": "true"
+  }
+}

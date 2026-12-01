@@ -1,0 +1,23 @@
+{
+  "id": "mce.arbiter.java.1.20.1.v2",
+  "clock": "game_tick",
+  "repeater_delay": 2,
+  "torch_delay": 2,
+  "dropper_delay": 4,
+  "hopper_cooldown": 8,
+  "return_hopper_delay": 7,
+  "readout_delay": 4,
+  "routes": {
+    "lock_a": [
+      {"port": "sample", "repeaters": 6, "invert": true},
+      {"port": "a", "repeaters": 6, "invert": true}
+    ],
+    "lock_b": [
+      {"port": "sample", "repeaters": 8, "invert": true},
+      {"port": "b", "repeaters": 6, "invert": true},
+      {"port": "a", "repeaters": 7, "invert": false}
+    ],
+    "reset": {"a": 3, "b": 2}
+  },
+  "scope": "The hand-wired core and ingress routes with no additional repeaters. The observed seven-tick return residence was calibrated on the manual circuit before running the layout holdout."
+}

@@ -1,0 +1,126 @@
+{
+  "profile": "java-1.20.1",
+  "order": {
+    "quantity": 12,
+    "deadline_gt": 3000,
+    "max_furnaces": 4
+  },
+  "relative_minimum": [
+    0,
+    0,
+    -2
+  ],
+  "ports": {
+    "source": [
+      [
+        0,
+        6,
+        0
+      ]
+    ],
+    "fuelA": [
+      [
+        0,
+        5,
+        1
+      ]
+    ],
+    "fuelB": [
+      [
+        0,
+        3,
+        1
+      ]
+    ],
+    "output": [
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "lanes": [
+    {
+      "lane": 0,
+      "furnaceA": "furnace-a0",
+      "furnaceB": "furnace-b0",
+      "middle": "middle0",
+      "outletHopper": "out-hopper0",
+      "lever": "service-lever0",
+      "leverPos": [
+        0,
+        3,
+        -2
+      ]
+    }
+  ],
+  "links": [
+    {
+      "type": "item.flow",
+      "from": "source0",
+      "to": "in-hopper0"
+    },
+    {
+      "type": "item.flow",
+      "from": "in-hopper0",
+      "to": "furnace-a0"
+    },
+    {
+      "type": "item.flow",
+      "from": "furnace-a0",
+      "to": "middle0"
+    },
+    {
+      "type": "item.flow",
+      "from": "middle0",
+      "to": "furnace-b0"
+    },
+    {
+      "type": "item.flow",
+      "from": "furnace-b0",
+      "to": "out-hopper0"
+    },
+    {
+      "type": "item.flow",
+      "from": "out-hopper0",
+      "to": "output0"
+    },
+    {
+      "type": "item.flow",
+      "from": "fuel-a0",
+      "to": "fuel-hopper-a0"
+    },
+    {
+      "type": "item.flow",
+      "from": "fuel-hopper-a0",
+      "to": "furnace-a0"
+    },
+    {
+      "type": "item.flow",
+      "from": "fuel-b0",
+      "to": "fuel-hopper-b0"
+    },
+    {
+      "type": "item.flow",
+      "from": "fuel-hopper-b0",
+      "to": "furnace-b0"
+    },
+    {
+      "type": "redstone.signal",
+      "from": "service-lever0",
+      "to": "middle0",
+      "via": "lever-support0"
+    }
+  ],
+  "materials": {
+    "minecraft:chest": 4,
+    "minecraft:furnace": 2,
+    "minecraft:hopper": 5,
+    "minecraft:lever": 1,
+    "minecraft:stone": 1
+  },
+  "coal_per_input": 3,
+  "fixture_sha256": "f6219ccf99455e7fb8ed57b2cfbb104f12fd69152d11e899ad2a9dbdb051efb7",
+  "blueprint_sha256": "d3fa13ab502cee17136df5ed6becdfd17c9ca532473d4defa69e2a6c2b5c166c"
+}

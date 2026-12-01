@@ -1,0 +1,35 @@
+{
+  "status": "UNSAT",
+  "game_test": "NOT_RUN",
+  "order": {
+    "quantity": 12,
+    "deadline_gt": 1700,
+    "max_furnaces": 2
+  },
+  "candidates": [
+    {
+      "lanes": 1,
+      "furnaces": 2,
+      "ideal_lower_bound_gt": 2598,
+      "model": {
+        "first_gt": 448,
+        "last_gt": 2648
+      },
+      "budget_ok": true,
+      "possible_within_deadline": false,
+      "model_meets_deadline": false
+    },
+    {
+      "lanes": 2,
+      "furnaces": 4,
+      "ideal_lower_bound_gt": 1398,
+      "model": {
+        "first_gt": 448,
+        "last_gt": 1448
+      },
+      "budget_ok": false,
+      "possible_within_deadline": false,
+      "model_meets_deadline": false
+    }
+  ]
+}

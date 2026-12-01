@@ -1,0 +1,22 @@
+{
+  "id": "mce:vanilla-transport-java-1.20.1",
+  "game": "1.20.1",
+  "dimensions": {
+    "minecraft:overworld": {"ultraWarm": false},
+    "minecraft:the_nether": {"ultraWarm": true}
+  },
+  "water_source": {
+    "transport": "water dispensed from a regular bucket into an empty valid target",
+    "requires": {"ultraWarm": false},
+    "water_cauldron_is_flow_source": false,
+    "source": "Minecraft Java 1.20.1 BucketItem.emptyContents"
+  },
+  "hopper_line": {
+    "requires": ["ticking block entities", "unlocked hoppers", "an accepting target inventory"],
+    "source": "Minecraft Java 1.20.1 HopperBlockEntity.pushItemsTick"
+  },
+  "packed_ice_relay": {
+    "requires": ["ticking item entities", "an initial impulse", "a catch surface at the receiving end"],
+    "source": "Minecraft Java 1.20.1 ItemEntity.tick and PistonMovingBlockEntity"
+  }
+}

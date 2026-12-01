@@ -1,0 +1,145 @@
+{
+  "status": "CANDIDATES",
+  "layouts": {
+    "band-slim": {
+      "horizontal_area": 72,
+      "village_groups": 1,
+      "placements": 340,
+      "bill_of_materials": {
+        "barrel": 1,
+        "comparator": 1,
+        "daylight_detector": 1,
+        "glass": 183,
+        "glass_pane": 43,
+        "hopper": 2,
+        "lava": 1,
+        "oak_fence_gate": 27,
+        "oak_trapdoor": 1,
+        "oak_wall_sign": 22,
+        "redstone_wire": 3,
+        "repeater": 1,
+        "stone": 42,
+        "water": 9,
+        "white_bed": 3
+      },
+      "needs_excavation": false,
+      "material_basis": "generated survival placements"
+    },
+    "band-low": {
+      "horizontal_area": 81,
+      "village_groups": 1,
+      "placements": 361,
+      "bill_of_materials": {
+        "barrel": 1,
+        "comparator": 1,
+        "daylight_detector": 1,
+        "glass": 193,
+        "glass_pane": 45,
+        "hopper": 2,
+        "lava": 1,
+        "oak_fence_gate": 29,
+        "oak_trapdoor": 1,
+        "oak_wall_sign": 22,
+        "redstone_wire": 3,
+        "repeater": 1,
+        "stone": 49,
+        "water": 9,
+        "white_bed": 3
+      },
+      "needs_excavation": false,
+      "material_basis": "generated survival placements"
+    },
+    "band-drop": {
+      "horizontal_area": 81,
+      "village_groups": 1,
+      "placements": 361,
+      "bill_of_materials": {
+        "barrel": 1,
+        "comparator": 1,
+        "daylight_detector": 1,
+        "glass": 193,
+        "glass_pane": 45,
+        "hopper": 2,
+        "lava": 1,
+        "oak_fence_gate": 29,
+        "oak_trapdoor": 1,
+        "oak_wall_sign": 22,
+        "redstone_wire": 3,
+        "repeater": 1,
+        "stone": 49,
+        "water": 9,
+        "white_bed": 3
+      },
+      "needs_excavation": false,
+      "material_basis": "generated survival placements"
+    },
+    "band-wide": {
+      "horizontal_area": 90,
+      "village_groups": 1,
+      "placements": 372,
+      "bill_of_materials": {
+        "barrel": 1,
+        "comparator": 1,
+        "daylight_detector": 1,
+        "glass": 193,
+        "glass_pane": 47,
+        "hopper": 2,
+        "lava": 1,
+        "oak_fence_gate": 31,
+        "oak_trapdoor": 1,
+        "oak_wall_sign": 22,
+        "redstone_wire": 3,
+        "repeater": 1,
+        "stone": 56,
+        "water": 9,
+        "white_bed": 3
+      },
+      "needs_excavation": false,
+      "material_basis": "generated survival placements"
+    },
+    "whole-night": {
+      "horizontal_area": 81,
+      "village_groups": 1,
+      "placements": 354,
+      "bill_of_materials": {
+        "barrel": 1,
+        "comparator": 1,
+        "daylight_detector": 1,
+        "glass": 190,
+        "glass_pane": 45,
+        "hopper": 2,
+        "lava": 1,
+        "oak_fence_gate": 29,
+        "oak_trapdoor": 1,
+        "oak_wall_sign": 22,
+        "stone": 49,
+        "water": 9,
+        "white_bed": 3
+      },
+      "needs_excavation": false,
+      "material_basis": "generated survival placements"
+    },
+    "jux": {
+      "horizontal_area": 98,
+      "village_groups": 1,
+      "placements": 269,
+      "needs_excavation": false,
+      "material_basis": "published blocks plus minecart"
+    },
+    "rays": {
+      "horizontal_area": 30,
+      "village_groups": 1,
+      "placements": 30,
+      "needs_excavation": true,
+      "material_basis": "conservative minimum, omitting terrain and perimeter torches; core hardware bounds"
+    },
+    "bigbooty": {
+      "horizontal_area": 225,
+      "village_groups": 3,
+      "placements": 299,
+      "needs_excavation": true,
+      "material_basis": "published materials list plus boat, clock filler excluded"
+    }
+  },
+  "target_profile": "java-1.20.1"
+}

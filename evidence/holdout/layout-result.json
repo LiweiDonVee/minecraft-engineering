@@ -1,0 +1,242 @@
+{
+  "status": "SAT",
+  "scope": {
+    "name": "holdout",
+    "mode": "planar-isolated-ingress",
+    "max_steps": 12,
+    "ports": {
+      "a": [
+        2,
+        18
+      ],
+      "b": [
+        2,
+        40
+      ],
+      "sample": [
+        1,
+        8
+      ],
+      "reset": [
+        52,
+        9
+      ]
+    },
+    "corridors": {
+      "a": {
+        "x": [
+          1,
+          5
+        ],
+        "z": [
+          16,
+          22
+        ]
+      },
+      "b": {
+        "x": [
+          1,
+          5
+        ],
+        "z": [
+          38,
+          42
+        ]
+      },
+      "sample": {
+        "x": [
+          1,
+          5
+        ],
+        "z": [
+          3,
+          10
+        ]
+      },
+      "reset": {
+        "x": [
+          51,
+          55
+        ],
+        "z": [
+          7,
+          12
+        ]
+      }
+    },
+    "keepout": [
+      [
+        3,
+        18
+      ],
+      [
+        3,
+        19
+      ],
+      [
+        3,
+        20
+      ],
+      [
+        3,
+        21
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ]
+    ]
+  },
+  "per_net": {
+    "a": {
+      "candidates": 21,
+      "partial_paths_examined": 143
+    },
+    "b": {
+      "candidates": 27,
+      "partial_paths_examined": 183
+    },
+    "sample": {
+      "candidates": 55,
+      "partial_paths_examined": 294
+    },
+    "reset": {
+      "candidates": 1,
+      "partial_paths_examined": 231
+    }
+  },
+  "objective": "minimum total Manhattan signal steps",
+  "rules": [
+    "one unbranched planar route per socket with no repeaters",
+    "route cells and adjacent signal cells are exclusive across nets",
+    "core and keep-out footprint fixed"
+  ],
+  "assignments_examined": 5,
+  "routes": {
+    "a": [
+      [
+        2,
+        18
+      ],
+      [
+        2,
+        17
+      ],
+      [
+        3,
+        17
+      ],
+      [
+        4,
+        17
+      ],
+      [
+        4,
+        18
+      ],
+      [
+        4,
+        19
+      ],
+      [
+        4,
+        20
+      ],
+      [
+        5,
+        20
+      ]
+    ],
+    "b": [
+      [
+        2,
+        40
+      ],
+      [
+        3,
+        40
+      ],
+      [
+        4,
+        40
+      ],
+      [
+        5,
+        40
+      ]
+    ],
+    "sample": [
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        5
+      ]
+    ],
+    "reset": [
+      [
+        52,
+        9
+      ],
+      [
+        51,
+        9
+      ]
+    ]
+  },
+  "total_steps": 20,
+  "manual_routes_blocked": [
+    "a",
+    "sample"
+  ]
+}

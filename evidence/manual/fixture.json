@@ -1,0 +1,5286 @@
+{
+  "name": "manual",
+  "ticks": 1080,
+  "stimuli": [
+    {
+      "tick": 0,
+      "values": {
+        "a": false,
+        "b": false
+      }
+    },
+    {
+      "tick": 24,
+      "values": {
+        "sample": true
+      }
+    },
+    {
+      "tick": 64,
+      "values": {
+        "sample": false
+      }
+    },
+    {
+      "tick": 90,
+      "values": {
+        "a": false,
+        "b": false
+      }
+    },
+    {
+      "tick": 110,
+      "values": {
+        "a": false,
+        "b": false
+      }
+    },
+    {
+      "tick": 134,
+      "values": {
+        "sample": true
+      }
+    },
+    {
+      "tick": 174,
+      "values": {
+        "sample": false
+      }
+    },
+    {
+      "tick": 194,
+      "values": {
+        "a": false,
+        "b": false
+      }
+    },
+    {
+      "tick": 200,
+      "values": {
+        "reset": true
+      }
+    },
+    {
+      "tick": 240,
+      "values": {
+        "reset": false
+      }
+    },
+    {
+      "tick": 270,
+      "values": {
+        "a": true,
+        "b": false
+      }
+    },
+    {
+      "tick": 294,
+      "values": {
+        "sample": true
+      }
+    },
+    {
+      "tick": 334,
+      "values": {
+        "sample": false
+      }
+    },
+    {
+      "tick": 360,
+      "values": {
+        "a": false,
+        "b": false
+      }
+    },
+    {
+      "tick": 380,
+      "values": {
+        "a": false,
+        "b": true
+      }
+    },
+    {
+      "tick": 404,
+      "values": {
+        "sample": true
+      }
+    },
+    {
+      "tick": 444,
+      "values": {
+        "sample": false
+      }
+    },
+    {
+      "tick": 464,
+      "values": {
+        "a": false,
+        "b": false
+      }
+    },
+    {
+      "tick": 470,
+      "values": {
+        "reset": true
+      }
+    },
+    {
+      "tick": 510,
+      "values": {
+        "reset": false
+      }
+    },
+    {
+      "tick": 540,
+      "values": {
+        "a": false,
+        "b": true
+      }
+    },
+    {
+      "tick": 564,
+      "values": {
+        "sample": true
+      }
+    },
+    {
+      "tick": 604,
+      "values": {
+        "sample": false
+      }
+    },
+    {
+      "tick": 630,
+      "values": {
+        "a": false,
+        "b": false
+      }
+    },
+    {
+      "tick": 650,
+      "values": {
+        "a": true,
+        "b": false
+      }
+    },
+    {
+      "tick": 674,
+      "values": {
+        "sample": true
+      }
+    },
+    {
+      "tick": 714,
+      "values": {
+        "sample": false
+      }
+    },
+    {
+      "tick": 734,
+      "values": {
+        "a": false,
+        "b": false
+      }
+    },
+    {
+      "tick": 740,
+      "values": {
+        "reset": true
+      }
+    },
+    {
+      "tick": 780,
+      "values": {
+        "reset": false
+      }
+    },
+    {
+      "tick": 810,
+      "values": {
+        "a": true,
+        "b": true
+      }
+    },
+    {
+      "tick": 834,
+      "values": {
+        "sample": true
+      }
+    },
+    {
+      "tick": 874,
+      "values": {
+        "sample": false
+      }
+    },
+    {
+      "tick": 900,
+      "values": {
+        "a": false,
+        "b": false
+      }
+    },
+    {
+      "tick": 920,
+      "values": {
+        "a": false,
+        "b": true
+      }
+    },
+    {
+      "tick": 944,
+      "values": {
+        "sample": true
+      }
+    },
+    {
+      "tick": 984,
+      "values": {
+        "sample": false
+      }
+    },
+    {
+      "tick": 1004,
+      "values": {
+        "a": false,
+        "b": false
+      }
+    },
+    {
+      "tick": 1010,
+      "values": {
+        "reset": true
+      }
+    },
+    {
+      "tick": 1050,
+      "values": {
+        "reset": false
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "pos": [
+        2,
+        0,
+        5
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        3,
+        0,
+        5
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        4,
+        0,
+        5
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        5,
+        0,
+        5
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        6,
+        0,
+        5
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        9,
+        0,
+        5
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        10,
+        0,
+        5
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        11,
+        0,
+        5
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        12,
+        0,
+        5
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        13,
+        0,
+        5
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        5
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        15,
+        0,
+        5
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        16,
+        0,
+        5
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        17,
+        0,
+        5
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        18,
+        0,
+        5
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        19,
+        0,
+        5
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        0,
+        5
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        6
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        0,
+        6
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        7
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        0,
+        7
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        8
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        0,
+        8
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        9
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        0,
+        9
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        0,
+        9
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        50,
+        0,
+        9
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        51,
+        0,
+        9
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        52,
+        0,
+        9
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        10
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        0,
+        10
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        0,
+        10
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        11
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        0,
+        11
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        0,
+        11
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        12
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        0,
+        12
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        0,
+        12
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        13
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        0,
+        13
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        0,
+        13
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        14
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        0,
+        14
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        0,
+        14
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        21,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        22,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        24,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        25,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        26,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        27,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        28,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        29,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        30,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        31,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        32,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        33,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        34,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        35,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        36,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        37,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        38,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        39,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        40,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        41,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        42,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        43,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        44,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        0,
+        15
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        16
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        0,
+        16
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        44,
+        0,
+        16
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        0,
+        16
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        17
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        0,
+        17
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        44,
+        0,
+        17
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        0,
+        17
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        18
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        0,
+        18
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        44,
+        0,
+        18
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        0,
+        18
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        19
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        0,
+        19
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        39,
+        0,
+        19
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        44,
+        0,
+        19
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        0,
+        19
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        2,
+        0,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        3,
+        0,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        4,
+        0,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        5,
+        0,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        6,
+        0,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        9,
+        0,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        19,
+        0,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        0,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        21,
+        0,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        22,
+        0,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        0,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        39,
+        0,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        44,
+        0,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        0,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        5,
+        0,
+        21
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        21
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        39,
+        0,
+        21
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        44,
+        0,
+        21
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        0,
+        21
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        5,
+        0,
+        22
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        22
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        39,
+        0,
+        22
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        44,
+        0,
+        22
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        46,
+        0,
+        22
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        0,
+        22
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        5,
+        0,
+        23
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        23
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        39,
+        0,
+        23
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        44,
+        0,
+        23
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        46,
+        0,
+        23
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        0,
+        23
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        5,
+        0,
+        24
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        24
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        39,
+        0,
+        24
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        46,
+        0,
+        24
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        0,
+        24
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        5,
+        0,
+        25
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        25
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        39,
+        0,
+        25
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        40,
+        0,
+        25
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        41,
+        0,
+        25
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        48,
+        0,
+        25
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        0,
+        25
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        5,
+        0,
+        26
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        26
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        43,
+        0,
+        26
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        5,
+        0,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        6,
+        0,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        7,
+        0,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        8,
+        0,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        9,
+        0,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        19,
+        0,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        0,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        21,
+        0,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        22,
+        0,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        0,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        24,
+        0,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        25,
+        0,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        26,
+        0,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        43,
+        0,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        45,
+        0,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        28
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        26,
+        0,
+        28
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        43,
+        0,
+        28
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        45,
+        0,
+        28
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        29
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        26,
+        0,
+        29
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        45,
+        0,
+        29
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        30
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        15,
+        0,
+        30
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        16,
+        0,
+        30
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        17,
+        0,
+        30
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        18,
+        0,
+        30
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        19,
+        0,
+        30
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        0,
+        30
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        26,
+        0,
+        30
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        45,
+        0,
+        30
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        0,
+        31
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        26,
+        0,
+        31
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        45,
+        0,
+        31
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        0,
+        32
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        26,
+        0,
+        32
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        45,
+        0,
+        32
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        0,
+        33
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        26,
+        0,
+        33
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        45,
+        0,
+        33
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        21,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        22,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        24,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        25,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        26,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        27,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        28,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        29,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        30,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        31,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        32,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        33,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        34,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        35,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        36,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        37,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        38,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        39,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        40,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        41,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        42,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        43,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        44,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        45,
+        0,
+        34
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        0,
+        35
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        0,
+        36
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        0,
+        37
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        0,
+        38
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        0,
+        39
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        2,
+        0,
+        40
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        3,
+        0,
+        40
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        4,
+        0,
+        40
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        5,
+        0,
+        40
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        6,
+        0,
+        40
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        9,
+        0,
+        40
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        10,
+        0,
+        40
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        11,
+        0,
+        40
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        12,
+        0,
+        40
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        13,
+        0,
+        40
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        0,
+        40
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        15,
+        0,
+        40
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        16,
+        0,
+        40
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        17,
+        0,
+        40
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        18,
+        0,
+        40
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        19,
+        0,
+        40
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        0,
+        40
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        21,
+        0,
+        40
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        22,
+        0,
+        40
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        0,
+        40
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        7,
+        1,
+        5
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        40,
+        1,
+        19
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        48,
+        1,
+        19
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        7,
+        1,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        10,
+        1,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        18,
+        1,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        44,
+        1,
+        24
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        42,
+        1,
+        25
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        47,
+        1,
+        25
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        45,
+        1,
+        26
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        10,
+        1,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        18,
+        1,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        7,
+        1,
+        40
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        41,
+        2,
+        19
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        47,
+        2,
+        19
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        11,
+        2,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        17,
+        2,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        11,
+        2,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        17,
+        2,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        42,
+        3,
+        19
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        43,
+        3,
+        19
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        44,
+        3,
+        19
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        45,
+        3,
+        19
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        46,
+        3,
+        19
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        12,
+        3,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        13,
+        3,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        3,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        15,
+        3,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        16,
+        3,
+        20
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        12,
+        3,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        13,
+        3,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        3,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        15,
+        3,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        16,
+        3,
+        27
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "pos": [
+        2,
+        1,
+        5
+      ],
+      "block": "minecraft:air",
+      "states": {}
+    },
+    {
+      "pos": [
+        3,
+        1,
+        5
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        4,
+        1,
+        5
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        5,
+        1,
+        5
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        6,
+        1,
+        5
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "west"
+      }
+    },
+    {
+      "pos": [
+        8,
+        1,
+        5
+      ],
+      "block": "minecraft:redstone_wall_torch",
+      "states": {
+        "facing": "east"
+      }
+    },
+    {
+      "pos": [
+        9,
+        1,
+        5
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        10,
+        1,
+        5
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        11,
+        1,
+        5
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        12,
+        1,
+        5
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        13,
+        1,
+        5
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        5
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        15,
+        1,
+        5
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        16,
+        1,
+        5
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        17,
+        1,
+        5
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        18,
+        1,
+        5
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        19,
+        1,
+        5
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        1,
+        5
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        6
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        1,
+        6
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        7
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        1,
+        7
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        8
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        1,
+        8
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "north"
+      }
+    },
+    {
+      "pos": [
+        14,
+        1,
+        9
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        1,
+        9
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        1,
+        9
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        50,
+        1,
+        9
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        51,
+        1,
+        9
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        52,
+        1,
+        9
+      ],
+      "block": "minecraft:air",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        10
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        1,
+        10
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        1,
+        10
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        11
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        1,
+        11
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        1,
+        11
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        12
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        1,
+        12
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        1,
+        12
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        13
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "north"
+      }
+    },
+    {
+      "pos": [
+        20,
+        1,
+        13
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        1,
+        13
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        14
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        1,
+        14
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "north"
+      }
+    },
+    {
+      "pos": [
+        49,
+        1,
+        14
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        21,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        22,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        24,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        25,
+        1,
+        15
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "west"
+      }
+    },
+    {
+      "pos": [
+        26,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        27,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        28,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        29,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        30,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        31,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        32,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        33,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        34,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        35,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        36,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        37,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        38,
+        1,
+        15
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "west"
+      }
+    },
+    {
+      "pos": [
+        39,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        40,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        41,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        42,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        43,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        44,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        1,
+        15
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        16
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        1,
+        16
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "south"
+      }
+    },
+    {
+      "pos": [
+        44,
+        1,
+        16
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        1,
+        16
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "north"
+      }
+    },
+    {
+      "pos": [
+        14,
+        1,
+        17
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        1,
+        17
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        44,
+        1,
+        17
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        1,
+        17
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        18
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        1,
+        18
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        44,
+        1,
+        18
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        1,
+        18
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        19
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        1,
+        19
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        39,
+        1,
+        19
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        44,
+        1,
+        19
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        1,
+        19
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        2,
+        1,
+        20
+      ],
+      "block": "minecraft:air",
+      "states": {}
+    },
+    {
+      "pos": [
+        3,
+        1,
+        20
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        4,
+        1,
+        20
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        5,
+        1,
+        20
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        6,
+        1,
+        20
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "west"
+      }
+    },
+    {
+      "pos": [
+        8,
+        1,
+        20
+      ],
+      "block": "minecraft:redstone_wall_torch",
+      "states": {
+        "facing": "east"
+      }
+    },
+    {
+      "pos": [
+        9,
+        1,
+        20
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        20
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        19,
+        1,
+        20
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        1,
+        20
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "west"
+      }
+    },
+    {
+      "pos": [
+        21,
+        1,
+        20
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        22,
+        1,
+        20
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        1,
+        20
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        39,
+        1,
+        20
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "north"
+      }
+    },
+    {
+      "pos": [
+        44,
+        1,
+        20
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        1,
+        20
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        5,
+        1,
+        21
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        21
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        39,
+        1,
+        21
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        44,
+        1,
+        21
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        1,
+        21
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        5,
+        1,
+        22
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        22
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        39,
+        1,
+        22
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        44,
+        1,
+        22
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        46,
+        1,
+        22
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        49,
+        1,
+        22
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        5,
+        1,
+        23
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        23
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        39,
+        1,
+        23
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        44,
+        1,
+        23
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "north"
+      }
+    },
+    {
+      "pos": [
+        46,
+        1,
+        23
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "south"
+      }
+    },
+    {
+      "pos": [
+        49,
+        1,
+        23
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        5,
+        1,
+        24
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "north"
+      }
+    },
+    {
+      "pos": [
+        14,
+        1,
+        24
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "north"
+      }
+    },
+    {
+      "pos": [
+        39,
+        1,
+        24
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        46,
+        1,
+        24
+      ],
+      "block": "minecraft:comparator",
+      "states": {
+        "facing": "south"
+      }
+    },
+    {
+      "pos": [
+        49,
+        1,
+        24
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        5,
+        1,
+        25
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        25
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        39,
+        1,
+        25
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        40,
+        1,
+        25
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        41,
+        1,
+        25
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "west"
+      }
+    },
+    {
+      "pos": [
+        43,
+        1,
+        25
+      ],
+      "block": "minecraft:dropper",
+      "states": {
+        "facing": "up"
+      }
+    },
+    {
+      "pos": [
+        44,
+        1,
+        25
+      ],
+      "block": "minecraft:hopper",
+      "states": {
+        "facing": "west"
+      }
+    },
+    {
+      "pos": [
+        45,
+        1,
+        25
+      ],
+      "block": "minecraft:hopper",
+      "states": {
+        "facing": "east"
+      }
+    },
+    {
+      "pos": [
+        46,
+        1,
+        25
+      ],
+      "block": "minecraft:dropper",
+      "states": {
+        "facing": "up"
+      }
+    },
+    {
+      "pos": [
+        48,
+        1,
+        25
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "east"
+      }
+    },
+    {
+      "pos": [
+        49,
+        1,
+        25
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        5,
+        1,
+        26
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        26
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        43,
+        1,
+        26
+      ],
+      "block": "minecraft:comparator",
+      "states": {
+        "facing": "north"
+      }
+    },
+    {
+      "pos": [
+        5,
+        1,
+        27
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        6,
+        1,
+        27
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        7,
+        1,
+        27
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        8,
+        1,
+        27
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "west"
+      }
+    },
+    {
+      "pos": [
+        9,
+        1,
+        27
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        27
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        19,
+        1,
+        27
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        1,
+        27
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "west"
+      }
+    },
+    {
+      "pos": [
+        21,
+        1,
+        27
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        22,
+        1,
+        27
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        1,
+        27
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        24,
+        1,
+        27
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        25,
+        1,
+        27
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        26,
+        1,
+        27
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        43,
+        1,
+        27
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "north"
+      }
+    },
+    {
+      "pos": [
+        45,
+        1,
+        27
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "south"
+      }
+    },
+    {
+      "pos": [
+        14,
+        1,
+        28
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        26,
+        1,
+        28
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        43,
+        1,
+        28
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        45,
+        1,
+        28
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        29
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        26,
+        1,
+        29
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        45,
+        1,
+        29
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        30
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        15,
+        1,
+        30
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        16,
+        1,
+        30
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        17,
+        1,
+        30
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "west"
+      }
+    },
+    {
+      "pos": [
+        18,
+        1,
+        30
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        19,
+        1,
+        30
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        1,
+        30
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        26,
+        1,
+        30
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        45,
+        1,
+        30
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        1,
+        31
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        26,
+        1,
+        31
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        45,
+        1,
+        31
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        1,
+        32
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        26,
+        1,
+        32
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        45,
+        1,
+        32
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        1,
+        33
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "north"
+      }
+    },
+    {
+      "pos": [
+        26,
+        1,
+        33
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "north"
+      }
+    },
+    {
+      "pos": [
+        45,
+        1,
+        33
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        21,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        22,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        24,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        25,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        26,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        27,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        28,
+        1,
+        34
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "west"
+      }
+    },
+    {
+      "pos": [
+        29,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        30,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        31,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        32,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        33,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        34,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        35,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        36,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        37,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        38,
+        1,
+        34
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "west"
+      }
+    },
+    {
+      "pos": [
+        39,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        40,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        41,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        42,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        43,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        44,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        45,
+        1,
+        34
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        1,
+        35
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "south"
+      }
+    },
+    {
+      "pos": [
+        23,
+        1,
+        36
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        1,
+        37
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        1,
+        38
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        1,
+        39
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        2,
+        1,
+        40
+      ],
+      "block": "minecraft:air",
+      "states": {}
+    },
+    {
+      "pos": [
+        3,
+        1,
+        40
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        4,
+        1,
+        40
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        5,
+        1,
+        40
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        6,
+        1,
+        40
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "west"
+      }
+    },
+    {
+      "pos": [
+        8,
+        1,
+        40
+      ],
+      "block": "minecraft:redstone_wall_torch",
+      "states": {
+        "facing": "east"
+      }
+    },
+    {
+      "pos": [
+        9,
+        1,
+        40
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        10,
+        1,
+        40
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        11,
+        1,
+        40
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        12,
+        1,
+        40
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        13,
+        1,
+        40
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        1,
+        40
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        15,
+        1,
+        40
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        16,
+        1,
+        40
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        17,
+        1,
+        40
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        18,
+        1,
+        40
+      ],
+      "block": "minecraft:repeater",
+      "states": {
+        "facing": "west"
+      }
+    },
+    {
+      "pos": [
+        19,
+        1,
+        40
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        20,
+        1,
+        40
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        21,
+        1,
+        40
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        22,
+        1,
+        40
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        23,
+        1,
+        40
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        40,
+        2,
+        19
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        48,
+        2,
+        19
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        10,
+        2,
+        20
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        18,
+        2,
+        20
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        43,
+        2,
+        25
+      ],
+      "block": "minecraft:hopper",
+      "states": {
+        "facing": "east"
+      }
+    },
+    {
+      "pos": [
+        44,
+        2,
+        25
+      ],
+      "block": "minecraft:chest",
+      "states": {
+        "facing": "north",
+        "type": "left"
+      }
+    },
+    {
+      "pos": [
+        45,
+        2,
+        25
+      ],
+      "block": "minecraft:chest",
+      "states": {
+        "facing": "north",
+        "type": "right"
+      }
+    },
+    {
+      "pos": [
+        46,
+        2,
+        25
+      ],
+      "block": "minecraft:hopper",
+      "states": {
+        "facing": "west"
+      }
+    },
+    {
+      "pos": [
+        10,
+        2,
+        27
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        18,
+        2,
+        27
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        41,
+        3,
+        19
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        47,
+        3,
+        19
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        11,
+        3,
+        20
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        17,
+        3,
+        20
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        11,
+        3,
+        27
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        17,
+        3,
+        27
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        42,
+        4,
+        19
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        43,
+        4,
+        19
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        44,
+        4,
+        19
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        45,
+        4,
+        19
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        46,
+        4,
+        19
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        12,
+        4,
+        20
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        13,
+        4,
+        20
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        4,
+        20
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        15,
+        4,
+        20
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        16,
+        4,
+        20
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        12,
+        4,
+        27
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        13,
+        4,
+        27
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        14,
+        4,
+        27
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        15,
+        4,
+        27
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    },
+    {
+      "pos": [
+        16,
+        4,
+        27
+      ],
+      "block": "minecraft:redstone_wire",
+      "states": {}
+    }
+  ],
+  "inputs": {
+    "a": [
+      2,
+      1,
+      20
+    ],
+    "b": [
+      2,
+      1,
+      40
+    ],
+    "sample": [
+      2,
+      1,
+      5
+    ],
+    "reset": [
+      52,
+      1,
+      9
+    ]
+  },
+  "probes": {
+    "not_5": {
+      "pos": [
+        8,
+        1,
+        5
+      ],
+      "property": "lit"
+    },
+    "not_20": {
+      "pos": [
+        8,
+        1,
+        20
+      ],
+      "property": "lit"
+    },
+    "not_40": {
+      "pos": [
+        8,
+        1,
+        40
+      ],
+      "property": "lit"
+    },
+    "lock_a_feed": {
+      "pos": [
+        44,
+        1,
+        22
+      ],
+      "property": "power"
+    },
+    "lock_b_feed": {
+      "pos": [
+        45,
+        1,
+        28
+      ],
+      "property": "power"
+    },
+    "reset_a_driver": {
+      "pos": [
+        41,
+        1,
+        25
+      ],
+      "property": "powered"
+    },
+    "reset_b_driver": {
+      "pos": [
+        48,
+        1,
+        25
+      ],
+      "property": "powered"
+    },
+    "unlock_a": {
+      "pos": [
+        44,
+        1,
+        25
+      ],
+      "property": "enabled"
+    },
+    "unlock_b": {
+      "pos": [
+        45,
+        1,
+        25
+      ],
+      "property": "enabled"
+    },
+    "x_bank_left": {
+      "pos": [
+        44,
+        2,
+        25
+      ],
+      "property": "type"
+    },
+    "x_bank_right": {
+      "pos": [
+        45,
+        2,
+        25
+      ],
+      "property": "type"
+    },
+    "output_a": {
+      "pos": [
+        43,
+        1,
+        27
+      ],
+      "property": "powered"
+    },
+    "output_b": {
+      "pos": [
+        46,
+        1,
+        23
+      ],
+      "property": "powered"
+    },
+    "jack_a": {
+      "pos": [
+        5,
+        1,
+        20
+      ],
+      "property": "power"
+    },
+    "jack_b": {
+      "pos": [
+        5,
+        1,
+        40
+      ],
+      "property": "power"
+    },
+    "jack_sample": {
+      "pos": [
+        5,
+        1,
+        5
+      ],
+      "property": "power"
+    },
+    "jack_reset": {
+      "pos": [
+        51,
+        1,
+        9
+      ],
+      "property": "power"
+    }
+  },
+  "containers": {
+    "bank_left": [
+      44,
+      2,
+      25
+    ],
+    "bank_right": [
+      45,
+      2,
+      25
+    ],
+    "collect_a": [
+      44,
+      1,
+      25
+    ],
+    "collect_b": [
+      45,
+      1,
+      25
+    ],
+    "grant_a": [
+      43,
+      1,
+      25
+    ],
+    "grant_b": [
+      46,
+      1,
+      25
+    ],
+    "return_a": [
+      43,
+      2,
+      25
+    ],
+    "return_b": [
+      46,
+      2,
+      25
+    ]
+  }
+}

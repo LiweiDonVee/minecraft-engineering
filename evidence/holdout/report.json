@@ -1,0 +1,145 @@
+{
+  "status": "PASS",
+  "design": "holdout",
+  "profile": {
+    "edition": "Java",
+    "game": "1.20.1",
+    "mojang_server_sha1": "84194a2f286ef7c14ed7ce0090dba59902951553",
+    "mojang_version_metadata": "https://piston-meta.mojang.com/v1/packages/b5489b3b37d583dd6d6e6c4b8db4e02784b01efb/1.20.1.json",
+    "mods": {
+      "minecraft": "1.20.1",
+      "fabric-resource-loader-v0": "0.11.10+1802ada577",
+      "java": "17",
+      "mixinextras": "0.4.1",
+      "mce_test_fixture": "0.1.0",
+      "fabricloader": "0.16.10",
+      "fabric-gametest-api-v1": "1.2.13+1802ada577",
+      "fabric-api-base": "0.4.31+1802ada577"
+    },
+    "java_runtime": "17.0.20.1+1-LTS",
+    "test_world": {
+      "randomTickSpeed": 3,
+      "seed": 0,
+      "dimension": "minecraft:overworld"
+    },
+    "observation_phase": "GameTest callback before stimulus writes"
+  },
+  "profile_sha256": "68db4dd9e0217bebda60a05990a5f3a53507ff8963991d6af8b2fae021724a71",
+  "checks": {
+    "fixture_identity": true,
+    "profile_matches": true,
+    "clean_containers": true,
+    "collectors_locked": true,
+    "shared_chest": true,
+    "native_gametest": true,
+    "contract": true,
+    "exact_differential": true
+  },
+  "block_placements": 551,
+  "contract": {
+    "scenarios": [
+      "idle",
+      "only_a",
+      "only_b",
+      "tie_a"
+    ],
+    "deadline_gt": 38,
+    "violations": [],
+    "continuous_samples": 1081
+  },
+  "difference_counts": {
+    "outputs": 0,
+    "inputs": 0,
+    "unlocks": 0,
+    "token": 0
+  },
+  "differential": {
+    "compared_ticks": 1081,
+    "lengths_match": true,
+    "differences": {
+      "outputs": [],
+      "inputs": [],
+      "unlocks": [],
+      "token": []
+    }
+  },
+  "output_transitions": [
+    {
+      "tick": 320,
+      "state": [
+        1,
+        0
+      ]
+    },
+    {
+      "tick": 484,
+      "state": [
+        0,
+        0
+      ]
+    },
+    {
+      "tick": 594,
+      "state": [
+        0,
+        1
+      ]
+    },
+    {
+      "tick": 752,
+      "state": [
+        0,
+        0
+      ]
+    },
+    {
+      "tick": 860,
+      "state": [
+        1,
+        0
+      ]
+    },
+    {
+      "tick": 1024,
+      "state": [
+        0,
+        0
+      ]
+    }
+  ],
+  "held_history_witnesses": [
+    {
+      "tick": 380,
+      "inputs": {
+        "a": false,
+        "b": false,
+        "sample": false,
+        "reset": false
+      },
+      "output": [
+        1,
+        0
+      ]
+    },
+    {
+      "tick": 650,
+      "inputs": {
+        "a": false,
+        "b": false,
+        "sample": false,
+        "reset": false
+      },
+      "output": [
+        0,
+        1
+      ]
+    }
+  ],
+  "sha256": {
+    "fixture.json": "b6ad5b7cfdea89abaadaffeca6d661ff9da0666be0d76472ff5483e286b6101e",
+    "game.jsonl": "2db9f085643a9c56333f24573e777ba5196c1b6e1efa036fe486b01f9b2abcdf",
+    "gametest.xml": "358210df7a2d0b5af2b77887e859376becd48df5e13e82f076fee6032f1d3a4d",
+    "model.jsonl": "d3798896677ec6717744f6ceca0eb30868e9a8acaa5d7fff808bd8d196c7a5f0",
+    "rules-java-1.20.1.json": "8b6bc426c482b1334fb583eb0101f7ac623534bdabdaf03f137056556428d819"
+  }
+}

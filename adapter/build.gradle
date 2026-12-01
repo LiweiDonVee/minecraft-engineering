@@ -1,0 +1,44 @@
+plugins {
+    id 'fabric-loom' version '1.9.2'
+}
+
+version = '0.1.0'
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://maven.fabricmc.net/' }
+}
+
+def profileMods = System.getenv('MCE_PROFILE_MODS')
+
+dependencies {
+    minecraft 'com.mojang:minecraft:1.20.1'
+    mappings loom.officialMojangMappings()
+    modImplementation 'net.fabricmc:fabric-loader:0.16.10'
+    modImplementation('net.fabricmc.fabric-api:fabric-gametest-api-v1:1.2.13+1802ada577') {
+        transitive = !profileMods
+    }
+    if (profileMods) {
+        modRuntimeOnly fileTree(profileMods) { include '*.jar' }
+    }
+}
+
+loom {
+    serverOnlyMinecraftJar()
+
+    runs {
+        gameTest {
+            server()
+            name 'MCE GameTest'
+            vmArg '-Dfabric-api.gametest'
+            vmArg '-Dfabric-api.gametest.report-file=reports/gametest.xml'
+            vmArg '-Xmx2G'
+            runDir (System.getenv('MCE_RUN_DIR') ?: ('build/gametest-runs/' + UUID.randomUUID()))
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 17
+    options.encoding = 'UTF-8'
+}

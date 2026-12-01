@@ -1,0 +1,49 @@
+{
+  "profile_id": "java-1.20.1-forge-47.4.0-create-6.0.6-default",
+  "placements": [
+    {"id": "drive", "block": "create:hand_crank", "position": [0, 2, 0], "state": {"facing": "west"}},
+    {"id": "clutch", "block": "create:clutch", "position": [1, 2, 0], "state": {"axis": "x"}},
+    {"id": "press", "block": "create:mechanical_press", "position": [2, 2, 0], "state": {"facing": "east"}},
+    {"id": "depot", "block": "create:depot", "position": [2, 0, 0], "state": {}},
+    {"id": "stop_switch", "block": "minecraft:lever", "position": [1, 2, 1], "state": {"face": "floor", "facing": "north"}},
+    {"id": "stop_support", "block": "minecraft:stone", "position": [1, 1, 1], "state": {}}
+  ],
+  "load_overlay": {
+    "id": "idle_press",
+    "block": "create:mechanical_press",
+    "position": [3, 2, 0],
+    "state": {"facing": "east"},
+    "input": "empty"
+  },
+  "control": {
+    "id": "stop",
+    "type": "redstone.signal",
+    "source": "stop_switch",
+    "target": "clutch",
+    "stimuli": {"run": 0, "stop": 15}
+  },
+  "shaft_source": {"id": "drive", "continuously_cranked": true},
+  "work": {
+    "shaft": "press",
+    "input_site": "depot",
+    "intended_recipe": "create:pressing/iron_ingot",
+    "intended_output": "create:iron_sheet",
+    "scope": "Mechanical drive requirement for the pressing station."
+  },
+  "requirements": {
+    "run": {"id": "press.driven_when_enabled", "press_min_effective_abs_rpm": 32},
+    "stop": {"id": "press.stops_without_stopping_drive", "press_effective_abs_rpm": 0, "drive_effective_abs_rpm": 32}
+  },
+  "expected": {
+    "create-press": {
+      "failed_requirements": [],
+      "run": {"capacity_su": 256, "load_su": 256, "margin_su": 0, "press_theoretical_abs_rpm": 32, "press_effective_abs_rpm": 32, "drive_effective_abs_rpm": 32, "state": "DRIVEN"},
+      "stop": {"capacity_su": 256, "load_su": 0, "press_theoretical_abs_rpm": 0, "press_effective_abs_rpm": 0, "drive_effective_abs_rpm": 32, "state": "CLUTCH_OPEN"}
+    },
+    "create-press-overload": {
+      "failed_requirements": ["press.driven_when_enabled"],
+      "run": {"capacity_su": 256, "load_su": 512, "margin_su": -256, "press_theoretical_abs_rpm": 32, "press_effective_abs_rpm": 0, "drive_effective_abs_rpm": 0, "state": "OVERSTRESSED"},
+      "stop": {"capacity_su": 256, "load_su": 0, "press_theoretical_abs_rpm": 0, "press_effective_abs_rpm": 0, "drive_effective_abs_rpm": 32, "state": "CLUTCH_OPEN"}
+    }
+  }
+}

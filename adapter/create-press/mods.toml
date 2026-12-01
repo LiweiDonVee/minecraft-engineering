@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="MIT"
+
+[[mods]]
+modId="mce_create_probe"
+version="0.1.0"
+displayName="MCE Create Press Probe"
+
+[[dependencies.mce_create_probe]]
+modId="create"
+mandatory=true
+versionRange="[6.0.6]"
+ordering="AFTER"
+side="SERVER"

@@ -1,0 +1,1236 @@
+{
+  "status": "PASS",
+  "header": {
+    "game": "1.20.1",
+    "mods": {
+      "minecraft": "1.20.1",
+      "fabric-resource-loader-v0": "0.11.10+1802ada577",
+      "java": "17",
+      "mixinextras": "0.4.1",
+      "mce_test_fixture": "0.1.0",
+      "fabricloader": "0.16.10",
+      "fabric-gametest-api-v1": "1.2.13+1802ada577",
+      "fabric-api-base": "0.4.31+1802ada577"
+    },
+    "weatherCycle": false,
+    "type": "header",
+    "naturalMobSpawning": false,
+    "design": "iron-farm",
+    "daylightCycle": true,
+    "fixtureSha256": "e1c601590c4535d9da92b0cffbe714b886a3553f91f9b7996ad040740f879fda",
+    "worldSeed": 0
+  },
+  "layouts": {
+    "band-drop": {
+      "horizontal_area": 81,
+      "village_groups": 1,
+      "placements": 361,
+      "bill_of_materials": {
+        "barrel": 1,
+        "comparator": 1,
+        "daylight_detector": 1,
+        "glass": 193,
+        "glass_pane": 45,
+        "hopper": 2,
+        "lava": 1,
+        "oak_fence_gate": 29,
+        "oak_trapdoor": 1,
+        "oak_wall_sign": 22,
+        "redstone_wire": 3,
+        "repeater": 1,
+        "stone": 49,
+        "water": 9,
+        "white_bed": 3
+      },
+      "needs_excavation": false,
+      "hopper_iron": 10,
+      "material_basis": "generated survival placements",
+      "counts": [
+        303,
+        265
+      ],
+      "operational": true,
+      "median_iron_per_game_hour": 284.0
+    },
+    "band-slim-catch": {
+      "horizontal_area": 72,
+      "village_groups": 1,
+      "placements": 340,
+      "bill_of_materials": {
+        "barrel": 1,
+        "comparator": 1,
+        "daylight_detector": 1,
+        "glass": 181,
+        "glass_pane": 43,
+        "hopper": 4,
+        "lava": 1,
+        "oak_fence_gate": 27,
+        "oak_trapdoor": 1,
+        "oak_wall_sign": 22,
+        "redstone_wire": 3,
+        "repeater": 1,
+        "stone": 42,
+        "water": 9,
+        "white_bed": 3
+      },
+      "needs_excavation": false,
+      "hopper_iron": 20,
+      "material_basis": "generated survival placements",
+      "counts": [
+        350,
+        365
+      ],
+      "operational": true,
+      "median_iron_per_game_hour": 357.5
+    },
+    "band-drop-catch": {
+      "horizontal_area": 81,
+      "village_groups": 1,
+      "placements": 361,
+      "bill_of_materials": {
+        "barrel": 1,
+        "comparator": 1,
+        "daylight_detector": 1,
+        "glass": 191,
+        "glass_pane": 45,
+        "hopper": 4,
+        "lava": 1,
+        "oak_fence_gate": 29,
+        "oak_trapdoor": 1,
+        "oak_wall_sign": 22,
+        "redstone_wire": 3,
+        "repeater": 1,
+        "stone": 49,
+        "water": 9,
+        "white_bed": 3
+      },
+      "needs_excavation": false,
+      "hopper_iron": 20,
+      "material_basis": "generated survival placements",
+      "counts": [
+        340,
+        343
+      ],
+      "operational": true,
+      "median_iron_per_game_hour": 341.5
+    },
+    "jux": {
+      "horizontal_area": 98,
+      "village_groups": 1,
+      "placements": 269,
+      "needs_excavation": false,
+      "material_basis": "published blocks plus minecart",
+      "counts": [
+        24,
+        20
+      ],
+      "operational": true,
+      "median_iron_per_game_hour": 22.0
+    },
+    "rays": {
+      "horizontal_area": 30,
+      "village_groups": 1,
+      "placements": 30,
+      "needs_excavation": true,
+      "material_basis": "conservative minimum, omitting terrain and perimeter torches; core hardware bounds",
+      "counts": [
+        0,
+        285
+      ],
+      "operational": false,
+      "median_iron_per_game_hour": 142.5
+    },
+    "bigbooty": {
+      "horizontal_area": 225,
+      "village_groups": 3,
+      "placements": 299,
+      "needs_excavation": true,
+      "material_basis": "published materials list plus boat, clock filler excluded",
+      "counts": [
+        412,
+        798
+      ],
+      "operational": false,
+      "median_iron_per_game_hour": 605.0
+    }
+  },
+  "trials": {
+    "band-drop-0": {
+      "layout": "band-drop",
+      "cold_start": {
+        "type": "stock",
+        "trial": "band-drop-0",
+        "tick": 0,
+        "day": 11000,
+        "worldTick": 182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          false,
+          true,
+          false
+        ],
+        "iron": 0,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": [],
+        "signal": 10,
+        "covered": false
+      },
+      "initial": {
+        "type": "stock",
+        "trial": "band-drop-0",
+        "tick": 24000,
+        "day": 35000,
+        "worldTick": 24182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          true,
+          true,
+          true
+        ],
+        "iron": 90,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 12,
+        "looseIronPositions": [
+          [
+            5.354659198556789,
+            -20.0,
+            4.544549074323712,
+            12
+          ]
+        ],
+        "signal": 10,
+        "covered": false
+      },
+      "final": {
+        "type": "stock",
+        "trial": "band-drop-0",
+        "tick": 96000,
+        "day": 107000,
+        "worldTick": 96182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          true,
+          true,
+          true
+        ],
+        "iron": 393,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 10,
+        "looseIronPositions": [
+          [
+            5.875,
+            -20.0,
+            4.470609907927937,
+            6
+          ],
+          [
+            4.999526670695445,
+            -20.0,
+            4.4879292151948675,
+            4
+          ]
+        ],
+        "signal": 10,
+        "covered": false
+      },
+      "iron": 303,
+      "births": 87,
+      "max_between_births_gt": 1400,
+      "first_iron_observed_gt": 3600,
+      "operational": true,
+      "sleep_counts": {
+        "0": 10,
+        "2": 9,
+        "1": 8
+      },
+      "first_sleep": 1032
+    },
+    "band-slim-catch-0": {
+      "layout": "band-slim-catch",
+      "cold_start": {
+        "type": "stock",
+        "trial": "band-slim-catch-0",
+        "tick": 0,
+        "day": 11000,
+        "worldTick": 182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          false,
+          true,
+          false
+        ],
+        "iron": 0,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": [],
+        "signal": 10,
+        "covered": false
+      },
+      "initial": {
+        "type": "stock",
+        "trial": "band-slim-catch-0",
+        "tick": 24000,
+        "day": 35000,
+        "worldTick": 24182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          false,
+          true,
+          true
+        ],
+        "iron": 103,
+        "liveGolems": 1,
+        "golemPositions": [
+          [
+            4.300000011920929,
+            -20.0,
+            3.737500011920929
+          ]
+        ],
+        "looseIron": 0,
+        "looseIronPositions": [],
+        "signal": 10,
+        "covered": false
+      },
+      "final": {
+        "type": "stock",
+        "trial": "band-slim-catch-0",
+        "tick": 96000,
+        "day": 107000,
+        "worldTick": 96182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          false,
+          true,
+          true
+        ],
+        "iron": 453,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": [],
+        "signal": 10,
+        "covered": false
+      },
+      "iron": 350,
+      "births": 86,
+      "max_between_births_gt": 1496,
+      "first_iron_observed_gt": 3600,
+      "operational": true,
+      "sleep_counts": {
+        "0": 277,
+        "2": 9,
+        "1": 8
+      },
+      "first_sleep": 1032
+    },
+    "band-drop-catch-0": {
+      "layout": "band-drop-catch",
+      "cold_start": {
+        "type": "stock",
+        "trial": "band-drop-catch-0",
+        "tick": 0,
+        "day": 11000,
+        "worldTick": 182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          false,
+          true,
+          false
+        ],
+        "iron": 0,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": [],
+        "signal": 10,
+        "covered": false
+      },
+      "initial": {
+        "type": "stock",
+        "trial": "band-drop-catch-0",
+        "tick": 24000,
+        "day": 35000,
+        "worldTick": 24182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          false,
+          true,
+          true
+        ],
+        "iron": 104,
+        "liveGolems": 1,
+        "golemPositions": [
+          [
+            5.300000011920929,
+            -20.0,
+            3.737500011920929
+          ]
+        ],
+        "looseIron": 0,
+        "looseIronPositions": [],
+        "signal": 10,
+        "covered": false
+      },
+      "final": {
+        "type": "stock",
+        "trial": "band-drop-catch-0",
+        "tick": 96000,
+        "day": 107000,
+        "worldTick": 96182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          true,
+          true,
+          true
+        ],
+        "iron": 444,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": [],
+        "signal": 10,
+        "covered": false
+      },
+      "iron": 340,
+      "births": 86,
+      "max_between_births_gt": 1496,
+      "first_iron_observed_gt": 3600,
+      "operational": true,
+      "sleep_counts": {
+        "0": 186,
+        "2": 9,
+        "1": 8
+      },
+      "first_sleep": 1032
+    },
+    "jux-0": {
+      "layout": "jux",
+      "cold_start": {
+        "type": "stock",
+        "trial": "jux-0",
+        "tick": 0,
+        "day": 11000,
+        "worldTick": 182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          false,
+          true,
+          false
+        ],
+        "iron": 0,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": []
+      },
+      "initial": {
+        "type": "stock",
+        "trial": "jux-0",
+        "tick": 24000,
+        "day": 35000,
+        "worldTick": 24182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          false,
+          true,
+          false
+        ],
+        "iron": 7,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": []
+      },
+      "final": {
+        "type": "stock",
+        "trial": "jux-0",
+        "tick": 96000,
+        "day": 107000,
+        "worldTick": 96182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          false,
+          true,
+          false
+        ],
+        "iron": 31,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": []
+      },
+      "iron": 24,
+      "births": 6,
+      "max_between_births_gt": 24000,
+      "first_iron_observed_gt": 15600,
+      "operational": true,
+      "sleep_counts": {
+        "0": 4,
+        "2": 4,
+        "1": 4
+      },
+      "first_sleep": 1024
+    },
+    "rays-0": {
+      "layout": "rays",
+      "cold_start": {
+        "type": "stock",
+        "trial": "rays-0",
+        "tick": 0,
+        "day": 11000,
+        "worldTick": 182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          true,
+          true,
+          true
+        ],
+        "iron": 0,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": []
+      },
+      "initial": {
+        "type": "stock",
+        "trial": "rays-0",
+        "tick": 24000,
+        "day": 35000,
+        "worldTick": 24182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          true,
+          true,
+          true
+        ],
+        "iron": 0,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": []
+      },
+      "final": {
+        "type": "stock",
+        "trial": "rays-0",
+        "tick": 96000,
+        "day": 107000,
+        "worldTick": 96182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          true,
+          true,
+          true
+        ],
+        "iron": 0,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": []
+      },
+      "iron": 0,
+      "births": 0,
+      "max_between_births_gt": null,
+      "first_iron_observed_gt": null,
+      "operational": false,
+      "sleep_counts": {
+        "2": 151,
+        "0": 136
+      },
+      "first_sleep": 1416
+    },
+    "bigbooty-0": {
+      "layout": "bigbooty",
+      "cold_start": {
+        "type": "stock",
+        "trial": "bigbooty-0",
+        "tick": 0,
+        "day": 11000,
+        "worldTick": 182,
+        "villagers": 9,
+        "zombies": 1,
+        "looking": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "iron": 0,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 1,
+        "looseIronPositions": [
+          [
+            6.125,
+            26.0,
+            7.806057190672959,
+            1
+          ]
+        ],
+        "clockPlatePowered": true
+      },
+      "initial": {
+        "type": "stock",
+        "trial": "bigbooty-0",
+        "tick": 24000,
+        "day": 35000,
+        "worldTick": 24182,
+        "villagers": 7,
+        "zombies": 1,
+        "looking": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "iron": 142,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 1,
+        "looseIronPositions": [
+          [
+            6.125,
+            26.0,
+            7.125,
+            1
+          ]
+        ],
+        "clockPlatePowered": true
+      },
+      "final": {
+        "type": "stock",
+        "trial": "bigbooty-0",
+        "tick": 96000,
+        "day": 107000,
+        "worldTick": 96182,
+        "villagers": 7,
+        "zombies": 1,
+        "looking": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "iron": 554,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 1,
+        "looseIronPositions": [
+          [
+            6.125,
+            26.0,
+            7.813976872483437,
+            1
+          ]
+        ],
+        "clockPlatePowered": true
+      },
+      "iron": 412,
+      "births": 104,
+      "max_between_births_gt": 800,
+      "first_iron_observed_gt": 2400,
+      "operational": false,
+      "sleep_counts": {
+        "1": 78,
+        "5": 9,
+        "7": 8,
+        "2": 33,
+        "6": 1,
+        "0": 9,
+        "3": 1,
+        "4": 2,
+        "8": 1
+      },
+      "first_sleep": 1424
+    },
+    "bigbooty-1": {
+      "layout": "bigbooty",
+      "cold_start": {
+        "type": "stock",
+        "trial": "bigbooty-1",
+        "tick": 0,
+        "day": 11000,
+        "worldTick": 182,
+        "villagers": 9,
+        "zombies": 1,
+        "looking": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "iron": 0,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 1,
+        "looseIronPositions": [
+          [
+            6.125,
+            26.0,
+            7.806057190672959,
+            1
+          ]
+        ],
+        "clockPlatePowered": true
+      },
+      "initial": {
+        "type": "stock",
+        "trial": "bigbooty-1",
+        "tick": 24000,
+        "day": 35000,
+        "worldTick": 24182,
+        "villagers": 9,
+        "zombies": 1,
+        "looking": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "iron": 211,
+        "liveGolems": 2,
+        "golemPositions": [
+          [
+            6.024443206442157,
+            3.0,
+            7.732922714391407
+          ],
+          [
+            7.536268928152296,
+            3.0,
+            7.292512154613917
+          ]
+        ],
+        "looseIron": 1,
+        "looseIronPositions": [
+          [
+            6.125,
+            26.0,
+            7.694143465250733,
+            1
+          ]
+        ],
+        "clockPlatePowered": true
+      },
+      "final": {
+        "type": "stock",
+        "trial": "bigbooty-1",
+        "tick": 96000,
+        "day": 107000,
+        "worldTick": 96182,
+        "villagers": 9,
+        "zombies": 1,
+        "looking": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "iron": 1009,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 1,
+        "looseIronPositions": [
+          [
+            6.125,
+            26.0,
+            7.875,
+            1
+          ]
+        ],
+        "clockPlatePowered": true
+      },
+      "iron": 798,
+      "births": 195,
+      "max_between_births_gt": 704,
+      "first_iron_observed_gt": 2400,
+      "operational": true,
+      "sleep_counts": {
+        "0": 74,
+        "4": 10,
+        "2": 8,
+        "3": 21,
+        "6": 7,
+        "7": 8,
+        "1": 11,
+        "5": 7,
+        "8": 7
+      },
+      "first_sleep": 1424
+    },
+    "rays-1": {
+      "layout": "rays",
+      "cold_start": {
+        "type": "stock",
+        "trial": "rays-1",
+        "tick": 0,
+        "day": 11000,
+        "worldTick": 182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          true,
+          true,
+          true
+        ],
+        "iron": 0,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": []
+      },
+      "initial": {
+        "type": "stock",
+        "trial": "rays-1",
+        "tick": 24000,
+        "day": 35000,
+        "worldTick": 24182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          true,
+          true,
+          true
+        ],
+        "iron": 96,
+        "liveGolems": 1,
+        "golemPositions": [
+          [
+            9.300000011920929,
+            1.1875,
+            10.300000011920929
+          ]
+        ],
+        "looseIron": 0,
+        "looseIronPositions": []
+      },
+      "final": {
+        "type": "stock",
+        "trial": "rays-1",
+        "tick": 96000,
+        "day": 107000,
+        "worldTick": 96182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          true,
+          true,
+          true
+        ],
+        "iron": 381,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": []
+      },
+      "iron": 285,
+      "births": 75,
+      "max_between_births_gt": 1200,
+      "first_iron_observed_gt": 1800,
+      "operational": true,
+      "sleep_counts": {
+        "1": 94,
+        "0": 89,
+        "2": 175
+      },
+      "first_sleep": 1160
+    },
+    "jux-1": {
+      "layout": "jux",
+      "cold_start": {
+        "type": "stock",
+        "trial": "jux-1",
+        "tick": 0,
+        "day": 11000,
+        "worldTick": 182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          false,
+          true,
+          false
+        ],
+        "iron": 0,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": []
+      },
+      "initial": {
+        "type": "stock",
+        "trial": "jux-1",
+        "tick": 24000,
+        "day": 35000,
+        "worldTick": 24182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          false,
+          true,
+          false
+        ],
+        "iron": 11,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": []
+      },
+      "final": {
+        "type": "stock",
+        "trial": "jux-1",
+        "tick": 96000,
+        "day": 107000,
+        "worldTick": 96182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          false,
+          true,
+          false
+        ],
+        "iron": 31,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": []
+      },
+      "iron": 20,
+      "births": 5,
+      "max_between_births_gt": 19304,
+      "first_iron_observed_gt": 16800,
+      "operational": true,
+      "sleep_counts": {
+        "0": 4,
+        "2": 4,
+        "1": 4
+      },
+      "first_sleep": 1024
+    },
+    "band-drop-catch-1": {
+      "layout": "band-drop-catch",
+      "cold_start": {
+        "type": "stock",
+        "trial": "band-drop-catch-1",
+        "tick": 0,
+        "day": 11000,
+        "worldTick": 182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          false,
+          true,
+          false
+        ],
+        "iron": 0,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": [],
+        "signal": 10,
+        "covered": false
+      },
+      "initial": {
+        "type": "stock",
+        "trial": "band-drop-catch-1",
+        "tick": 24000,
+        "day": 35000,
+        "worldTick": 24182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          true,
+          true,
+          true
+        ],
+        "iron": 111,
+        "liveGolems": 1,
+        "golemPositions": [
+          [
+            5.300000011920929,
+            2.1606005868490143,
+            2.5
+          ]
+        ],
+        "looseIron": 0,
+        "looseIronPositions": [],
+        "signal": 10,
+        "covered": false
+      },
+      "final": {
+        "type": "stock",
+        "trial": "band-drop-catch-1",
+        "tick": 96000,
+        "day": 107000,
+        "worldTick": 96182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          true,
+          true,
+          true
+        ],
+        "iron": 454,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": [],
+        "signal": 10,
+        "covered": false
+      },
+      "iron": 343,
+      "births": 90,
+      "max_between_births_gt": 1400,
+      "first_iron_observed_gt": 3600,
+      "operational": true,
+      "sleep_counts": {
+        "2": 9,
+        "0": 10,
+        "1": 8
+      },
+      "first_sleep": 1024
+    },
+    "band-slim-catch-1": {
+      "layout": "band-slim-catch",
+      "cold_start": {
+        "type": "stock",
+        "trial": "band-slim-catch-1",
+        "tick": 0,
+        "day": 11000,
+        "worldTick": 182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          false,
+          true,
+          false
+        ],
+        "iron": 0,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": [],
+        "signal": 10,
+        "covered": false
+      },
+      "initial": {
+        "type": "stock",
+        "trial": "band-slim-catch-1",
+        "tick": 24000,
+        "day": 35000,
+        "worldTick": 24182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          false,
+          true,
+          true
+        ],
+        "iron": 104,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": [],
+        "signal": 10,
+        "covered": false
+      },
+      "final": {
+        "type": "stock",
+        "trial": "band-slim-catch-1",
+        "tick": 96000,
+        "day": 107000,
+        "worldTick": 96182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          false,
+          true,
+          true
+        ],
+        "iron": 469,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": [],
+        "signal": 10,
+        "covered": false
+      },
+      "iron": 365,
+      "births": 90,
+      "max_between_births_gt": 1400,
+      "first_iron_observed_gt": 3600,
+      "operational": true,
+      "sleep_counts": {
+        "2": 9,
+        "0": 356,
+        "1": 8
+      },
+      "first_sleep": 1072
+    },
+    "band-drop-1": {
+      "layout": "band-drop",
+      "cold_start": {
+        "type": "stock",
+        "trial": "band-drop-1",
+        "tick": 0,
+        "day": 11000,
+        "worldTick": 182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          false,
+          true,
+          false
+        ],
+        "iron": 0,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": [],
+        "signal": 10,
+        "covered": false
+      },
+      "initial": {
+        "type": "stock",
+        "trial": "band-drop-1",
+        "tick": 24000,
+        "day": 35000,
+        "worldTick": 24182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          false,
+          true,
+          true
+        ],
+        "iron": 92,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 0,
+        "looseIronPositions": [],
+        "signal": 10,
+        "covered": false
+      },
+      "final": {
+        "type": "stock",
+        "trial": "band-drop-1",
+        "tick": 96000,
+        "day": 107000,
+        "worldTick": 96182,
+        "villagers": 3,
+        "zombies": 1,
+        "looking": [
+          false,
+          true,
+          true
+        ],
+        "iron": 357,
+        "liveGolems": 0,
+        "golemPositions": [],
+        "looseIron": 20,
+        "looseIronPositions": [
+          [
+            5.506285338700934,
+            -20.0,
+            5.1160414356431545,
+            20
+          ]
+        ],
+        "signal": 10,
+        "covered": false
+      },
+      "iron": 265,
+      "births": 87,
+      "max_between_births_gt": 1496,
+      "first_iron_observed_gt": 3600,
+      "operational": true,
+      "sleep_counts": {
+        "2": 9,
+        "0": 348,
+        "1": 8
+      },
+      "first_sleep": 1024
+    }
+  },
+  "frontier": [
+    "band-slim-catch",
+    "jux"
+  ],
+  "dominated_by": {
+    "band-drop": [
+      "band-slim-catch",
+      "band-drop-catch"
+    ],
+    "band-slim-catch": [],
+    "band-drop-catch": [
+      "band-slim-catch"
+    ],
+    "jux": []
+  },
+  "dominated_without_excavation_axis": {
+    "band-drop": [
+      "band-slim-catch",
+      "band-drop-catch"
+    ],
+    "band-slim-catch": [],
+    "band-drop-catch": [
+      "band-slim-catch"
+    ],
+    "jux": []
+  },
+  "recommended": "band-slim-catch",
+  "measurement_ticks": [
+    24000,
+    96000
+  ],
+  "trace_sha256": "84e719c4e41b1500de27151d4508b534604938c0807317bd99d9cee0f7804620"
+}

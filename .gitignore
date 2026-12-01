@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.gradle/
+adapter/build/
+adapter/run-gametest/
+runs/
+.env
+.DS_Store

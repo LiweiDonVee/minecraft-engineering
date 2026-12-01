@@ -1,0 +1,31 @@
+{
+  "id": "ecologics:prickly_pear_growth_and_harvest",
+  "profile": "mce:java-1.20.1-fabric-ecologics-2.2.2",
+  "cactus": "minecraft:cactus",
+  "fruit": {
+    "block": "ecologics:prickly_pear",
+    "item": "ecologics:prickly_pear",
+    "planting_cell_above_second_cactus": 2,
+    "requires_air": true,
+    "requires_third_cactus": true,
+    "requires_first_cactus": true,
+    "inherits_cactus_random_tick_at_age": 15,
+    "growth_chance_config": "desert.pricklyPearGrowthChance",
+    "default_growth_chance": 1.0,
+    "requires_cactus_below": true,
+    "young_drop_count": 1,
+    "mature_drop_age": 3
+  },
+  "evidence": {
+    "status": "Documented",
+    "release": "https://modrinth.com/mod/ecologics/version/1CHAex8J",
+    "public_implementation_reference": "https://github.com/samedifferent/Ecologics/tree/4169f43f60a72e74af3c75d63d4efd78bf375582",
+    "reference_scope": "Related 1.20.1 source revision. The exact 2.2.2 rules were checked in the pinned release jar.",
+    "release_artifact_entries_checked": [
+      "samebutdifferent/ecologics/mixin/fabric/CactusBlockMixin.class",
+      "samebutdifferent/ecologics/block/PricklyPearBlock.class",
+      "samebutdifferent/ecologics/registry/fabric/ModConfigFabric$Desert.class",
+      "data/ecologics/loot_tables/blocks/prickly_pear.json"
+    ]
+  }
+}

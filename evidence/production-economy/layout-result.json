@@ -1,0 +1,306 @@
+{
+  "case": "smooth-stone-line",
+  "profile": "java-1.20.1",
+  "order": {
+    "quantity": 12,
+    "deadline_gt": 3000,
+    "max_furnaces": 4
+  },
+  "candidates": [
+    {
+      "lanes": 1,
+      "furnaces": 2,
+      "ideal_lower_bound_gt": 2598,
+      "model": {
+        "first_gt": 448,
+        "last_gt": 2648
+      },
+      "budget_ok": true,
+      "possible_within_deadline": true,
+      "model_meets_deadline": true
+    },
+    {
+      "lanes": 2,
+      "furnaces": 4,
+      "ideal_lower_bound_gt": 1398,
+      "model": {
+        "first_gt": 448,
+        "last_gt": 1448
+      },
+      "budget_ok": true,
+      "possible_within_deadline": true,
+      "model_meets_deadline": true
+    }
+  ],
+  "status": "FEASIBLE_MODEL",
+  "scope": "one or two matched serial furnace pairs, common external chests, no other machine types",
+  "selected": {
+    "lanes": 1,
+    "furnaces": 2,
+    "ideal_lower_bound_gt": 2598,
+    "model": {
+      "first_gt": 448,
+      "last_gt": 2648
+    },
+    "budget_ok": true,
+    "possible_within_deadline": true,
+    "model_meets_deadline": true
+  },
+  "fault_model": {
+    "first_gt": 448,
+    "last_gt": 3202
+  },
+  "links": [
+    {
+      "type": "item.flow",
+      "from": "source0",
+      "to": "in-hopper0"
+    },
+    {
+      "type": "item.flow",
+      "from": "in-hopper0",
+      "to": "furnace-a0"
+    },
+    {
+      "type": "item.flow",
+      "from": "furnace-a0",
+      "to": "middle0"
+    },
+    {
+      "type": "item.flow",
+      "from": "middle0",
+      "to": "furnace-b0"
+    },
+    {
+      "type": "item.flow",
+      "from": "furnace-b0",
+      "to": "out-hopper0"
+    },
+    {
+      "type": "item.flow",
+      "from": "out-hopper0",
+      "to": "output0"
+    },
+    {
+      "type": "item.flow",
+      "from": "fuel-a0",
+      "to": "fuel-hopper-a0"
+    },
+    {
+      "type": "item.flow",
+      "from": "fuel-hopper-a0",
+      "to": "furnace-a0"
+    },
+    {
+      "type": "item.flow",
+      "from": "fuel-b0",
+      "to": "fuel-hopper-b0"
+    },
+    {
+      "type": "item.flow",
+      "from": "fuel-hopper-b0",
+      "to": "furnace-b0"
+    },
+    {
+      "type": "redstone.signal",
+      "from": "service-lever0",
+      "to": "middle0",
+      "via": "lever-support0"
+    }
+  ],
+  "ports": {
+    "source": [
+      "source0"
+    ],
+    "fuelA": [
+      "fuel-a0"
+    ],
+    "fuelB": [
+      "fuel-b0"
+    ],
+    "output": [
+      "output0"
+    ]
+  },
+  "placements": [
+    {
+      "id": "output0",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "block": "minecraft:chest",
+      "states": {
+        "facing": "north",
+        "type": "single",
+        "waterlogged": "false"
+      }
+    },
+    {
+      "id": "out-hopper0",
+      "pos": [
+        0,
+        1,
+        0
+      ],
+      "block": "minecraft:hopper",
+      "states": {
+        "facing": "down",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "furnace-b0",
+      "pos": [
+        0,
+        2,
+        0
+      ],
+      "block": "minecraft:furnace",
+      "states": {
+        "facing": "north",
+        "lit": "false"
+      }
+    },
+    {
+      "id": "middle0",
+      "pos": [
+        0,
+        3,
+        0
+      ],
+      "block": "minecraft:hopper",
+      "states": {
+        "facing": "down",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "furnace-a0",
+      "pos": [
+        0,
+        4,
+        0
+      ],
+      "block": "minecraft:furnace",
+      "states": {
+        "facing": "north",
+        "lit": "false"
+      }
+    },
+    {
+      "id": "in-hopper0",
+      "pos": [
+        0,
+        5,
+        0
+      ],
+      "block": "minecraft:hopper",
+      "states": {
+        "facing": "down",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "source0",
+      "pos": [
+        0,
+        6,
+        0
+      ],
+      "block": "minecraft:chest",
+      "states": {
+        "facing": "north",
+        "type": "single",
+        "waterlogged": "false"
+      }
+    },
+    {
+      "id": "fuel-hopper-b0",
+      "pos": [
+        0,
+        2,
+        1
+      ],
+      "block": "minecraft:hopper",
+      "states": {
+        "facing": "north",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "fuel-b0",
+      "pos": [
+        0,
+        3,
+        1
+      ],
+      "block": "minecraft:chest",
+      "states": {
+        "facing": "north",
+        "type": "single",
+        "waterlogged": "false"
+      }
+    },
+    {
+      "id": "fuel-hopper-a0",
+      "pos": [
+        0,
+        4,
+        1
+      ],
+      "block": "minecraft:hopper",
+      "states": {
+        "facing": "north",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "fuel-a0",
+      "pos": [
+        0,
+        5,
+        1
+      ],
+      "block": "minecraft:chest",
+      "states": {
+        "facing": "north",
+        "type": "single",
+        "waterlogged": "false"
+      }
+    },
+    {
+      "id": "lever-support0",
+      "pos": [
+        0,
+        3,
+        -1
+      ],
+      "block": "minecraft:stone",
+      "states": {}
+    },
+    {
+      "id": "service-lever0",
+      "pos": [
+        0,
+        3,
+        -2
+      ],
+      "block": "minecraft:lever",
+      "states": {
+        "face": "wall",
+        "facing": "north",
+        "powered": "false"
+      }
+    }
+  ],
+  "fuel_per_port": 3,
+  "materials": {
+    "minecraft:chest": 4,
+    "minecraft:furnace": 2,
+    "minecraft:hopper": 5,
+    "minecraft:lever": 1,
+    "minecraft:stone": 1
+  }
+}

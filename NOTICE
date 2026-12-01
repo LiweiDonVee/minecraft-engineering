@@ -1,0 +1,10 @@
+Minecraft Engineering
+
+This repository contains original engineering models, probes, fixtures, and reports.
+
+The Gradle wrapper scripts and wrapper JAR are from Gradle 8.11.1, copyright
+Gradle, Inc. and the original contributors, under Apache License 2.0.
+The official Gradle distribution is downloaded when the wrapper is run.
+
+Minecraft, its server runtime, and optional mods are obtained from their own
+publishers. Community design manifests link to each author's distribution.

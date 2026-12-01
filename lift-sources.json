@@ -1,0 +1,30 @@
+[
+  {
+    "id": "reddit-double",
+    "file": "elevator-reddit.litematic",
+    "page": "https://www.reddit.com/r/redstone/comments/1mgj7gy/",
+    "download": "https://www.mediafire.com/file/uscts3811lydkye/truly_tileable_dropper_elevator_v1.1.litematic/file",
+    "sha256": "8e12d025697bb6a1395bc2c837a0df05d996a0ee4d04a0919ad7a3b09fc3bf2b",
+    "credit": "No-Marketing963 and LucidRedtone; schematic metadata Prragma",
+    "adaptation": "Single z=3 slice with its native input and output double chests."
+  },
+  {
+    "id": "storage-c1-plus2",
+    "file": "storagetech.litematic",
+    "page": "https://github.com/Storage-Catalog/Archive/blob/7766bf9f035eb8ea43e8ed759403265fb82b2fbf/Archive/DT_dropper-transport/DT002_1-Wide_Hopper-speed_Dropper_Elevators/README.md",
+    "forum": "https://discord.com/channels/1375556143186837695/1388317501406056528",
+    "download": "https://raw.githubusercontent.com/Storage-Catalog/Archive/7766bf9f035eb8ea43e8ed759403265fb82b2fbf/Archive/DT_dropper-transport/DT002_1-Wide_Hopper-speed_Dropper_Elevators/attachments/DT002_1_Wide_Hopper_Speed_Dropper_Elevators.litematic",
+    "sha256": "49ecbc28c841144b370fbd318daaba44fb917aaf3addb0e9a71ce18d68ce74fc",
+    "credit": "DT002 authors RaPsCaLLioN1138, Andrews54757, Walter and Minestop",
+    "adaptation": "Region C1 with two copies of its top module and two boundary chests."
+  },
+  {
+    "id": "redstonepedia-four",
+    "file": "redstonepedia-lift-4.litematic",
+    "page": "https://vjeux.github.io/redstonepedia/circuits/elevator-items/lift-pair-n0.html",
+    "download": "https://vjeux.github.io/redstonepedia/designs/circuits/elevator-items/lift-pair-n0.litematic",
+    "sha256": "55f02b40eea106919b24ebeab7b16176b4f0d7fc02591c2b530271354796b7b1",
+    "credit": "Redstonepedia (vjeux)",
+    "adaptation": "Native four-block design, author-specified boundary chests and startup block."
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "order": {
+    "quantity": 37,
+    "deadline_gt": 4100,
+    "max_furnaces": 4
+  },
+  "checks": {
+    "profile_and_fixture": true,
+    "native_gametest": true,
+    "placed:normal": true,
+    "clock:normal": true,
+    "single_external_load:normal": true,
+    "mass_balance:normal": true,
+    "delivery:normal": true,
+    "lock_readback:normal": true,
+    "normal_transfer_diagnosis_clear": true,
+    "placed:blocked": true,
+    "clock:blocked": true,
+    "single_external_load:blocked": true,
+    "mass_balance:blocked": true,
+    "delivery:blocked": true,
+    "lock_readback:blocked": true,
+    "localized_backlog": true,
+    "recovered_same_batch": true,
+    "independent_lane_continued": true,
+    "normal_deadline": true,
+    "ideal_bound": true
+  },
+  "furnaces": 4,
+  "trials": {
+    "normal": {
+      "first_gt": 427,
+      "last_gt": 4027,
+      "delivered": 37,
+      "received_by_deadline": 37,
+      "model_last_gt": 4048,
+      "last_error_gt": -21
+    },
+    "blocked": {
+      "first_gt": 427,
+      "last_gt": 4388,
+      "delivered": 37,
+      "received_by_deadline": 35,
+      "model_last_gt": 4402,
+      "last_error_gt": -14,
+      "diagnosis": {
+        "code": "TRANSFER_LOCKED_WITH_UPSTREAM_OUTPUT",
+        "lane": 1,
+        "transfer": "middle1",
+        "position": [
+          1,
+          3,
+          0
+        ],
+        "first_observed_gt": 609,
+        "max_waiting_stone": 3,
+        "unlock_gt": 1170
+      },
+      "first_unblocked_lane_output_during_fault_gt": 619
+    }
+  },
+  "header": {
+    "game": "1.20.1",
+    "type": "header",
+    "design": "smooth-stone-line",
+    "phase": "every game tick after any external input change; store changes and 100-tick checkpoints",
+    "mods": {
+      "minecraft": "1.20.1",
+      "fabric-resource-loader-v0": "0.11.10+1802ada577",
+      "java": "17",
+      "mixinextras": "0.4.1",
+      "mce_test_fixture": "0.1.0",
+      "fabricloader": "0.16.10",
+      "fabric-gametest-api-v1": "1.2.13+1802ada577",
+      "fabric-api-base": "0.4.31+1802ada577"
+    },
+    "fixtureSha256": "e238c56f96cc4452225aa4ac34f4def7bda4613dc8f2c9670eff3db3399e2025"
+  },
+  "trace_sha256": "ff4aecb85adc164f9e5cd83f414a17633efc9f203ca45cd3ec4a4737c097e2b3",
+  "build": {
+    "blueprint": "smooth-stone.litematic",
+    "sidecar": "build.json",
+    "sha256": "a6652147ab7e329497a4ce57e0056e2d0686c9d8024756e7bc967aa379781880"
+  }
+}

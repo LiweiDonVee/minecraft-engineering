@@ -1,0 +1,14 @@
+{
+  "profile": "java-1.20.1",
+  "recipes": [
+    {"id": "minecraft:stone", "input": "minecraft:cobblestone", "output": "minecraft:stone", "cook_gt": 200},
+    {"id": "minecraft:smooth_stone", "input": "minecraft:stone", "output": "minecraft:smooth_stone", "cook_gt": 200}
+  ],
+  "hopper_cooldown_gt": 8,
+  "fuel": {"item": "minecraft:coal", "burn_gt": 1600},
+  "source": {
+    "server_sha1": "84194a2f286ef7c14ed7ce0090dba59902951553",
+    "recipes": ["data/minecraft/recipes/stone.json", "data/minecraft/recipes/smooth_stone.json"],
+    "mechanism_symbols": ["net.minecraft.world.level.block.entity.HopperBlockEntity", "net.minecraft.world.level.block.entity.AbstractFurnaceBlockEntity"]
+  }
+}

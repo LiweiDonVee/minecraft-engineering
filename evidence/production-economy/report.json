@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "order": {
+    "quantity": 12,
+    "deadline_gt": 3000,
+    "max_furnaces": 4
+  },
+  "checks": {
+    "profile_and_fixture": true,
+    "native_gametest": true,
+    "placed:normal": true,
+    "clock:normal": true,
+    "single_external_load:normal": true,
+    "mass_balance:normal": true,
+    "delivery:normal": true,
+    "lock_readback:normal": true,
+    "normal_transfer_diagnosis_clear": true,
+    "placed:blocked": true,
+    "clock:blocked": true,
+    "single_external_load:blocked": true,
+    "mass_balance:blocked": true,
+    "delivery:blocked": true,
+    "lock_readback:blocked": true,
+    "localized_backlog": true,
+    "recovered_same_batch": true,
+    "normal_deadline": true,
+    "ideal_bound": true
+  },
+  "furnaces": 2,
+  "trials": {
+    "normal": {
+      "first_gt": 427,
+      "last_gt": 2627,
+      "delivered": 12,
+      "received_by_deadline": 12,
+      "model_last_gt": 2648,
+      "last_error_gt": -21
+    },
+    "blocked": {
+      "first_gt": 427,
+      "last_gt": 3188,
+      "delivered": 12,
+      "received_by_deadline": 11,
+      "model_last_gt": 3202,
+      "last_error_gt": -14,
+      "diagnosis": {
+        "code": "TRANSFER_LOCKED_WITH_UPSTREAM_OUTPUT",
+        "lane": 0,
+        "transfer": "middle0",
+        "position": [
+          0,
+          3,
+          0
+        ],
+        "first_observed_gt": 609,
+        "max_waiting_stone": 3,
+        "unlock_gt": 1170
+      }
+    }
+  },
+  "header": {
+    "phase": "every game tick after any external input change; store changes and 100-tick checkpoints",
+    "design": "smooth-stone-line",
+    "type": "header",
+    "game": "1.20.1",
+    "fixtureSha256": "f6219ccf99455e7fb8ed57b2cfbb104f12fd69152d11e899ad2a9dbdb051efb7",
+    "mods": {
+      "minecraft": "1.20.1",
+      "fabric-resource-loader-v0": "0.11.10+1802ada577",
+      "mixinextras": "0.4.1",
+      "java": "17",
+      "mce_test_fixture": "0.1.0",
+      "fabricloader": "0.16.10",
+      "fabric-gametest-api-v1": "1.2.13+1802ada577",
+      "fabric-api-base": "0.4.31+1802ada577"
+    }
+  },
+  "trace_sha256": "07ba620719bd65e233a4b84528af8e36379610076d1d5012ddf2e5a6f78f7210",
+  "build": {
+    "blueprint": "smooth-stone.litematic",
+    "sidecar": "build.json",
+    "sha256": "d3fa13ab502cee17136df5ed6becdfd17c9ca532473d4defa69e2a6c2b5c166c"
+  }
+}

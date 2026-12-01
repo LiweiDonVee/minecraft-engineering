@@ -1,0 +1,76 @@
+{
+  "layout": "band-slim-catch",
+  "relativeMinimum": [
+    -2,
+    -22,
+    -4
+  ],
+  "outlets": [
+    [
+      3,
+      -22,
+      4
+    ]
+  ],
+  "clock": [
+    -2,
+    3,
+    -1
+  ],
+  "shutter": [
+    0,
+    2,
+    -1
+  ],
+  "actors": [
+    {
+      "kind": "villager",
+      "pos": [
+        -0.5,
+        1,
+        0.5
+      ]
+    },
+    {
+      "kind": "villager",
+      "pos": [
+        0.5,
+        1,
+        0.5
+      ]
+    },
+    {
+      "kind": "villager",
+      "pos": [
+        1.5,
+        1,
+        0.5
+      ]
+    },
+    {
+      "kind": "zombie",
+      "pos": [
+        0.5,
+        1,
+        -1.5
+      ]
+    }
+  ],
+  "bill_of_materials": {
+    "barrel": 1,
+    "comparator": 1,
+    "daylight_detector": 1,
+    "glass": 181,
+    "glass_pane": 43,
+    "hopper": 4,
+    "lava": 1,
+    "oak_fence_gate": 27,
+    "oak_trapdoor": 1,
+    "oak_wall_sign": 22,
+    "redstone_wire": 3,
+    "repeater": 1,
+    "stone": 42,
+    "water": 9,
+    "white_bed": 3
+  }
+}

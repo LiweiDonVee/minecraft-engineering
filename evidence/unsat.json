@@ -1,0 +1,264 @@
+{
+  "history": {
+    "status": "UNSAT",
+    "scope": {
+      "state": "none",
+      "feedback": "none",
+      "time_dependence": "none",
+      "settling_bound_ticks": 18,
+      "environment": "same fixed external context for both histories"
+    },
+    "witnesses": [
+      {
+        "tick": 380,
+        "inputs": {
+          "a": false,
+          "b": false,
+          "sample": false,
+          "reset": false
+        },
+        "held_since_after_tick": 360,
+        "stable_for_ticks": 20,
+        "required_output": [
+          1,
+          0
+        ]
+      },
+      {
+        "tick": 650,
+        "inputs": {
+          "a": false,
+          "b": false,
+          "sample": false,
+          "reset": false
+        },
+        "held_since_after_tick": 630,
+        "stable_for_ticks": 20,
+        "required_output": [
+          0,
+          1
+        ]
+      }
+    ],
+    "reason": "A settled combinational circuit must return a single output for the same four inputs."
+  },
+  "routing": {
+    "certificate": {
+      "status": "UNSAT",
+      "port": "a",
+      "scope": "Four-neighbor planar paths inside the declared corridor minus keep-out cells",
+      "start": [
+        2,
+        18
+      ],
+      "jack": [
+        5,
+        20
+      ],
+      "reachable": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          1,
+          20
+        ],
+        [
+          1,
+          21
+        ],
+        [
+          1,
+          22
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          22
+        ]
+      ],
+      "reason": "The jack is unreachable even after removing length and signal-isolation constraints."
+    },
+    "solver": {
+      "status": "UNSAT",
+      "scope": {
+        "name": "sealed_a_corridor",
+        "mode": "planar-isolated-ingress",
+        "max_steps": 12,
+        "ports": {
+          "a": [
+            2,
+            18
+          ],
+          "b": [
+            2,
+            40
+          ],
+          "sample": [
+            1,
+            8
+          ],
+          "reset": [
+            52,
+            9
+          ]
+        },
+        "corridors": {
+          "a": {
+            "x": [
+              1,
+              5
+            ],
+            "z": [
+              16,
+              22
+            ]
+          },
+          "b": {
+            "x": [
+              1,
+              5
+            ],
+            "z": [
+              38,
+              42
+            ]
+          },
+          "sample": {
+            "x": [
+              1,
+              5
+            ],
+            "z": [
+              3,
+              10
+            ]
+          },
+          "reset": {
+            "x": [
+              51,
+              55
+            ],
+            "z": [
+              7,
+              12
+            ]
+          }
+        },
+        "keepout": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            16
+          ],
+          [
+            3,
+            17
+          ],
+          [
+            3,
+            18
+          ],
+          [
+            3,
+            19
+          ],
+          [
+            3,
+            20
+          ],
+          [
+            3,
+            21
+          ],
+          [
+            3,
+            22
+          ]
+        ]
+      },
+      "per_net": {
+        "a": {
+          "candidates": 0,
+          "partial_paths_examined": 38
+        },
+        "b": {
+          "candidates": 27,
+          "partial_paths_examined": 183
+        },
+        "sample": {
+          "candidates": 55,
+          "partial_paths_examined": 294
+        },
+        "reset": {
+          "candidates": 1,
+          "partial_paths_examined": 231
+        }
+      },
+      "objective": "minimum total Manhattan signal steps",
+      "rules": [
+        "one unbranched planar route per socket with no repeaters",
+        "route cells and adjacent signal cells are exclusive across nets",
+        "core and keep-out footprint fixed"
+      ],
+      "unroutable_ports": [
+        "a"
+      ]
+    }
+  }
+}

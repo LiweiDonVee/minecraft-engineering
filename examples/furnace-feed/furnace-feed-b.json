@@ -1,0 +1,18 @@
+{
+  "profile": "java-1.20.1",
+  "goal": {
+    "window_gt": 80,
+    "fuel_per_row": {"west": 8, "east": 8}
+  },
+  "reported_observation": {"one_row_starved": true, "other_row_receives_fuel": true},
+  "fixture": {
+    "fuel": "minecraft:coal",
+    "offered_pieces": 16,
+    "entry_block": "minecraft:honey_block",
+    "inlet": {"hopper_count": 1, "launch_period_gt": 4},
+    "available_blocks": [
+      "minecraft:stone", "minecraft:glass", "minecraft:flower_pot",
+      "minecraft:honey_block", "minecraft:anvil", "minecraft:smooth_stone_slab"
+    ]
+  }
+}

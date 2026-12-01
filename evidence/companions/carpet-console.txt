@@ -1,0 +1,5 @@
+[23:30:29] [main/INFO]: Loading Minecraft 1.20.1 with Fabric Loader 0.16.10
+	- carpet 1.4.112+v230608
+[23:30:38] [Server thread/INFO]: [Not Secure] [Server] MCE_MONITOR_BEGIN
+[23:30:39] [Server thread/INFO]: [Not Secure] [Server] MCE_MONITOR_DONE
+[23:30:39] [Server thread/INFO]: Storage mce_monitor:sample has the following contents: {after: {tick: 4202L, outlet1: [{Slot: 0b, id: "minecraft:smooth_stone", Count: 37b}], outlet0: []}, complete: 1b, before: {tick: 2L, outlet1: [], outlet0: []}, plan: "4fd10676ca288176c86dcfea0a551876672a99bd9fee771c9d70b18211556b18"}

@@ -1,0 +1,123 @@
+{
+  "id": "mce-companions-java-1.20.1-fabric",
+  "minecraft": "1.20.1",
+  "fabric_loader": "0.16.10",
+  "java": 17,
+  "mods": [
+    {
+      "id": "fabric-api",
+      "title": "Fabric API",
+      "version": "0.92.2+1.20.1",
+      "release": "https://modrinth.com/mod/fabric-api/version/P7uGFii0",
+      "file": "fabric-api-0.92.2+1.20.1.jar",
+      "download": "https://cdn.modrinth.com/data/P7dR8mSH/versions/P7uGFii0/fabric-api-0.92.2%2B1.20.1.jar",
+      "hashes": {
+        "sha1": "625ee015ee426d9b677382a7bb661383d89c0807",
+        "sha512": "a9b461e9e28871002072337adc69e829f5a59c05a39ffe1f6a27df7daff392ac25c8e5a6c01ff340b3eef99cecc42b21c012766a7c87446ca442f9ea1b04aca6"
+      },
+      "size": 2107289,
+      "server": false
+    },
+    {
+      "id": "malilib",
+      "title": "MaLiLib",
+      "version": "0.16.3",
+      "release": "https://modrinth.com/mod/malilib/version/V7yLDtJV",
+      "file": "malilib-fabric-1.20.1-0.16.3.jar",
+      "download": "https://cdn.modrinth.com/data/GcWjdA9I/versions/V7yLDtJV/malilib-fabric-1.20.1-0.16.3.jar",
+      "hashes": {
+        "sha1": "94d4dd8a82e493d956b423019134d8c48ee737be",
+        "sha512": "2c16a64cf9af03569618c6bd0359797bbaecec854ac8e8197e9180b1739eb74b6157a9c389a4f8dd8b4aabe52227aafb8d2a6b6b72732ed3c450ff9a0849234c"
+      },
+      "size": 545403,
+      "server": false
+    },
+    {
+      "id": "litematica",
+      "title": "Litematica",
+      "version": "0.15.4",
+      "release": "https://modrinth.com/mod/litematica/version/1ZTpW1lr",
+      "file": "litematica-fabric-1.20.1-0.15.4.jar",
+      "download": "https://cdn.modrinth.com/data/bEpr0Arc/versions/1ZTpW1lr/litematica-fabric-1.20.1-0.15.4.jar",
+      "hashes": {
+        "sha1": "68bc88228d567ec0c56dd5d308d51c4cb5eab3ff",
+        "sha512": "3cf1f2a16997e5a1dcda37b2626595f37873a39e33c254af1a7eda986aa13be74449d56fe706db7f158ed1a047271a48fa705091e5c71e3b0aa28d0d53c7cb01"
+      },
+      "size": 923876,
+      "server": false
+    },
+    {
+      "id": "carpet",
+      "title": "Carpet Mod",
+      "version": "1.4.112+v230608",
+      "release": "https://modrinth.com/mod/carpet/version/K0Wj117C",
+      "file": "fabric-carpet-1.20-1.4.112+v230608.jar",
+      "download": "https://cdn.modrinth.com/data/TQTTVgYE/versions/K0Wj117C/fabric-carpet-1.20-1.4.112%2Bv230608.jar",
+      "hashes": {
+        "sha1": "29faa4d1c22509b67a6d66b2a8c9d3b5aa483b65",
+        "sha512": "bf9060e6b1d30d676d9efd30369ccb5baef164fc2d87aad7c7a19d2d9265b5d1d328428a308bdd15960a26bfe46dcd823a236c39f4e26474847354337b043c51"
+      },
+      "size": 1577482,
+      "server": true
+    },
+    {
+      "id": "tweakeroo",
+      "camera": "tweakeroo",
+      "title": "Tweakeroo",
+      "version": "0.17.1",
+      "release": "https://modrinth.com/mod/tweakeroo/version/mb6K7CK1",
+      "file": "tweakeroo-fabric-1.20.1-0.17.1.jar",
+      "download": "https://cdn.modrinth.com/data/t5wuYk45/versions/mb6K7CK1/tweakeroo-fabric-1.20.1-0.17.1.jar",
+      "hashes": {
+        "sha1": "2a18f5905f9e10c6a3b45388b4401ec135b3b3cf",
+        "sha512": "7dfab4369dbb76b716829cff3298ccdcd14666e400449ef87bbeed998d074508c1b92d311b812c4514b07dc9c58588bc3be6841c4281c91467bad7dcf471feb0"
+      },
+      "size": 273435,
+      "server": false
+    },
+    {
+      "id": "tweakermore",
+      "camera": "tweakeroo",
+      "title": "TweakerMore",
+      "version": "3.33.2",
+      "release": "https://modrinth.com/mod/tweakermore/version/pGbsmvNv",
+      "file": "tweakermore-v3.33.2-mc1.20.1.jar",
+      "download": "https://cdn.modrinth.com/data/GBeCx05I/versions/pGbsmvNv/tweakermore-v3.33.2-mc1.20.1.jar",
+      "hashes": {
+        "sha1": "558b24e1ebcea948f7d73809d67038a493c6438c",
+        "sha512": "7d4cfd3f78ffdbf0d6c240bfb2a1fe0abdae5bc8b550c1f8aa78336a1f106642ea57b6f8c41beffe8ec03325fe4a57f0e4d08cc5403c299800d18dd6832828a9"
+      },
+      "size": 1174992,
+      "server": false
+    },
+    {
+      "id": "minihud",
+      "title": "MiniHUD",
+      "version": "0.27.1",
+      "release": "https://modrinth.com/mod/minihud/version/s4CUdPPN",
+      "file": "minihud-fabric-1.20.1-0.27.1.jar",
+      "download": "https://cdn.modrinth.com/data/UMxybHE8/versions/s4CUdPPN/minihud-fabric-1.20.1-0.27.1.jar",
+      "hashes": {
+        "sha1": "8347b83dd02718cc1b187e5ea83f371e0ac26ab7",
+        "sha512": "913d4b745db01c05d4f12b62d045b098b24a7a26b918446e4682c3a0c3a5b8029c7b824b27007a9b627761d0eed784eb92f1b1f0f5ec8b78d07739d563b9b160"
+      },
+      "size": 328743,
+      "server": false
+    },
+    {
+      "id": "freecam",
+      "camera": "freecam",
+      "title": "Freecam",
+      "version": "1.2.1+1.20",
+      "release": "https://modrinth.com/mod/freecam/version/dKy60O1Y",
+      "file": "freecam-fabric-1.2.1+1.20.jar",
+      "download": "https://cdn.modrinth.com/data/XeEZ3fK2/versions/dKy60O1Y/freecam-fabric-1.2.1%2B1.20.jar",
+      "hashes": {
+        "sha1": "6b3cd76183cc840a9e40c7a4d648fafdc25e682f",
+        "sha512": "82aa4e926b564476fed5a07a52811c9c28c348f5506c4b5648c4979bf6fa69033c86ff15e474d6e26a7f6029ab70ee16aef2a131686c9c83d85357c033a73f26"
+      },
+      "size": 1071661,
+      "server": false
+    }
+  ]
+}

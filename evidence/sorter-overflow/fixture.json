@@ -1,0 +1,1141 @@
+{
+  "name": "sorter-overflow",
+  "kind": "sorter_overflow",
+  "order": {
+    "target": "minecraft:egg",
+    "filler_stock": {
+      "minecraft:ender_pearl": 1,
+      "minecraft:paper": 3
+    },
+    "max_wire": 4
+  },
+  "rulesSha256": "3fa10273850fda6ecb3f5300abfc73c25c305dbf01ed0c1cf008a2562f5f8e1e",
+  "rigs": [
+    {
+      "id": "reference",
+      "target": "minecraft:cobblestone",
+      "wire": 3,
+      "preload": 41,
+      "targetCapacity": 64,
+      "fillers": [
+        "minecraft:paper",
+        "minecraft:paper",
+        "minecraft:paper",
+        "minecraft:paper"
+      ],
+      "blocks": [
+        {
+          "pos": [
+            0,
+            3,
+            0
+          ],
+          "block": "minecraft:hopper",
+          "states": {
+            "facing": "down",
+            "enabled": "true"
+          }
+        },
+        {
+          "pos": [
+            1,
+            1,
+            0
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            2,
+            1,
+            0
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            3,
+            1,
+            0
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            4,
+            1,
+            0
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            0,
+            2,
+            0
+          ],
+          "block": "minecraft:hopper",
+          "states": {
+            "facing": "west",
+            "enabled": "true"
+          }
+        },
+        {
+          "pos": [
+            1,
+            2,
+            0
+          ],
+          "block": "minecraft:comparator",
+          "states": {
+            "facing": "west",
+            "mode": "compare",
+            "powered": "false"
+          }
+        },
+        {
+          "pos": [
+            5,
+            1,
+            0
+          ],
+          "block": "minecraft:redstone_wall_torch",
+          "states": {
+            "facing": "east",
+            "lit": "true"
+          }
+        },
+        {
+          "pos": [
+            5,
+            0,
+            0
+          ],
+          "block": "minecraft:hopper",
+          "states": {
+            "facing": "down",
+            "enabled": "false"
+          }
+        },
+        {
+          "pos": [
+            5,
+            -1,
+            0
+          ],
+          "block": "minecraft:barrel",
+          "states": {}
+        },
+        {
+          "pos": [
+            2,
+            2,
+            0
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        },
+        {
+          "pos": [
+            3,
+            2,
+            0
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        },
+        {
+          "pos": [
+            4,
+            2,
+            0
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        },
+        {
+          "pos": [
+            1,
+            1,
+            1
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            2,
+            1,
+            1
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            3,
+            1,
+            1
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            4,
+            1,
+            1
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            0,
+            2,
+            1
+          ],
+          "block": "minecraft:hopper",
+          "states": {
+            "facing": "west",
+            "enabled": "true"
+          }
+        },
+        {
+          "pos": [
+            1,
+            2,
+            1
+          ],
+          "block": "minecraft:comparator",
+          "states": {
+            "facing": "west",
+            "mode": "compare",
+            "powered": "false"
+          }
+        },
+        {
+          "pos": [
+            5,
+            1,
+            1
+          ],
+          "block": "minecraft:redstone_wall_torch",
+          "states": {
+            "facing": "east",
+            "lit": "true"
+          }
+        },
+        {
+          "pos": [
+            5,
+            0,
+            1
+          ],
+          "block": "minecraft:hopper",
+          "states": {
+            "facing": "down",
+            "enabled": "false"
+          }
+        },
+        {
+          "pos": [
+            5,
+            -1,
+            1
+          ],
+          "block": "minecraft:barrel",
+          "states": {}
+        },
+        {
+          "pos": [
+            2,
+            2,
+            1
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        },
+        {
+          "pos": [
+            3,
+            2,
+            1
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        },
+        {
+          "pos": [
+            4,
+            2,
+            1
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        }
+      ]
+    },
+    {
+      "id": "requested",
+      "target": "minecraft:egg",
+      "wire": 4,
+      "preload": 15,
+      "targetCapacity": 16,
+      "fillers": [
+        "minecraft:ender_pearl",
+        "minecraft:paper",
+        "minecraft:paper",
+        "minecraft:paper"
+      ],
+      "blocks": [
+        {
+          "pos": [
+            0,
+            3,
+            0
+          ],
+          "block": "minecraft:hopper",
+          "states": {
+            "facing": "down",
+            "enabled": "true"
+          }
+        },
+        {
+          "pos": [
+            1,
+            1,
+            0
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            2,
+            1,
+            0
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            3,
+            1,
+            0
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            4,
+            1,
+            0
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            5,
+            1,
+            0
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            0,
+            2,
+            0
+          ],
+          "block": "minecraft:hopper",
+          "states": {
+            "facing": "west",
+            "enabled": "true"
+          }
+        },
+        {
+          "pos": [
+            1,
+            2,
+            0
+          ],
+          "block": "minecraft:comparator",
+          "states": {
+            "facing": "west",
+            "mode": "compare",
+            "powered": "false"
+          }
+        },
+        {
+          "pos": [
+            6,
+            1,
+            0
+          ],
+          "block": "minecraft:redstone_wall_torch",
+          "states": {
+            "facing": "east",
+            "lit": "true"
+          }
+        },
+        {
+          "pos": [
+            6,
+            0,
+            0
+          ],
+          "block": "minecraft:hopper",
+          "states": {
+            "facing": "down",
+            "enabled": "false"
+          }
+        },
+        {
+          "pos": [
+            6,
+            -1,
+            0
+          ],
+          "block": "minecraft:barrel",
+          "states": {}
+        },
+        {
+          "pos": [
+            2,
+            2,
+            0
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        },
+        {
+          "pos": [
+            3,
+            2,
+            0
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        },
+        {
+          "pos": [
+            4,
+            2,
+            0
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        },
+        {
+          "pos": [
+            5,
+            2,
+            0
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        },
+        {
+          "pos": [
+            1,
+            1,
+            1
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            2,
+            1,
+            1
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            3,
+            1,
+            1
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            4,
+            1,
+            1
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            5,
+            1,
+            1
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            0,
+            2,
+            1
+          ],
+          "block": "minecraft:hopper",
+          "states": {
+            "facing": "west",
+            "enabled": "true"
+          }
+        },
+        {
+          "pos": [
+            1,
+            2,
+            1
+          ],
+          "block": "minecraft:comparator",
+          "states": {
+            "facing": "west",
+            "mode": "compare",
+            "powered": "false"
+          }
+        },
+        {
+          "pos": [
+            6,
+            1,
+            1
+          ],
+          "block": "minecraft:redstone_wall_torch",
+          "states": {
+            "facing": "east",
+            "lit": "true"
+          }
+        },
+        {
+          "pos": [
+            6,
+            0,
+            1
+          ],
+          "block": "minecraft:hopper",
+          "states": {
+            "facing": "down",
+            "enabled": "false"
+          }
+        },
+        {
+          "pos": [
+            6,
+            -1,
+            1
+          ],
+          "block": "minecraft:barrel",
+          "states": {}
+        },
+        {
+          "pos": [
+            2,
+            2,
+            1
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        },
+        {
+          "pos": [
+            3,
+            2,
+            1
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        },
+        {
+          "pos": [
+            4,
+            2,
+            1
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        },
+        {
+          "pos": [
+            5,
+            2,
+            1
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        }
+      ]
+    },
+    {
+      "id": "shorter",
+      "target": "minecraft:egg",
+      "wire": 3,
+      "preload": 9,
+      "targetCapacity": 16,
+      "fillers": [
+        "minecraft:ender_pearl",
+        "minecraft:paper",
+        "minecraft:paper",
+        "minecraft:paper"
+      ],
+      "blocks": [
+        {
+          "pos": [
+            0,
+            3,
+            0
+          ],
+          "block": "minecraft:hopper",
+          "states": {
+            "facing": "down",
+            "enabled": "true"
+          }
+        },
+        {
+          "pos": [
+            1,
+            1,
+            0
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            2,
+            1,
+            0
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            3,
+            1,
+            0
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            4,
+            1,
+            0
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            0,
+            2,
+            0
+          ],
+          "block": "minecraft:hopper",
+          "states": {
+            "facing": "west",
+            "enabled": "true"
+          }
+        },
+        {
+          "pos": [
+            1,
+            2,
+            0
+          ],
+          "block": "minecraft:comparator",
+          "states": {
+            "facing": "west",
+            "mode": "compare",
+            "powered": "false"
+          }
+        },
+        {
+          "pos": [
+            5,
+            1,
+            0
+          ],
+          "block": "minecraft:redstone_wall_torch",
+          "states": {
+            "facing": "east",
+            "lit": "true"
+          }
+        },
+        {
+          "pos": [
+            5,
+            0,
+            0
+          ],
+          "block": "minecraft:hopper",
+          "states": {
+            "facing": "down",
+            "enabled": "false"
+          }
+        },
+        {
+          "pos": [
+            5,
+            -1,
+            0
+          ],
+          "block": "minecraft:barrel",
+          "states": {}
+        },
+        {
+          "pos": [
+            2,
+            2,
+            0
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        },
+        {
+          "pos": [
+            3,
+            2,
+            0
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        },
+        {
+          "pos": [
+            4,
+            2,
+            0
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        },
+        {
+          "pos": [
+            1,
+            1,
+            1
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            2,
+            1,
+            1
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            3,
+            1,
+            1
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            4,
+            1,
+            1
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            0,
+            2,
+            1
+          ],
+          "block": "minecraft:hopper",
+          "states": {
+            "facing": "west",
+            "enabled": "true"
+          }
+        },
+        {
+          "pos": [
+            1,
+            2,
+            1
+          ],
+          "block": "minecraft:comparator",
+          "states": {
+            "facing": "west",
+            "mode": "compare",
+            "powered": "false"
+          }
+        },
+        {
+          "pos": [
+            5,
+            1,
+            1
+          ],
+          "block": "minecraft:redstone_wall_torch",
+          "states": {
+            "facing": "east",
+            "lit": "true"
+          }
+        },
+        {
+          "pos": [
+            5,
+            0,
+            1
+          ],
+          "block": "minecraft:hopper",
+          "states": {
+            "facing": "down",
+            "enabled": "false"
+          }
+        },
+        {
+          "pos": [
+            5,
+            -1,
+            1
+          ],
+          "block": "minecraft:barrel",
+          "states": {}
+        },
+        {
+          "pos": [
+            2,
+            2,
+            1
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        },
+        {
+          "pos": [
+            3,
+            2,
+            1
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        },
+        {
+          "pos": [
+            4,
+            2,
+            1
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        }
+      ]
+    },
+    {
+      "id": "replacement_stock",
+      "target": "minecraft:egg",
+      "wire": 3,
+      "preload": 10,
+      "targetCapacity": 16,
+      "fillers": [
+        "minecraft:paper",
+        "minecraft:paper",
+        "minecraft:paper",
+        "minecraft:paper"
+      ],
+      "blocks": [
+        {
+          "pos": [
+            0,
+            3,
+            0
+          ],
+          "block": "minecraft:hopper",
+          "states": {
+            "facing": "down",
+            "enabled": "true"
+          }
+        },
+        {
+          "pos": [
+            1,
+            1,
+            0
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            2,
+            1,
+            0
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            3,
+            1,
+            0
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            4,
+            1,
+            0
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            0,
+            2,
+            0
+          ],
+          "block": "minecraft:hopper",
+          "states": {
+            "facing": "west",
+            "enabled": "true"
+          }
+        },
+        {
+          "pos": [
+            1,
+            2,
+            0
+          ],
+          "block": "minecraft:comparator",
+          "states": {
+            "facing": "west",
+            "mode": "compare",
+            "powered": "false"
+          }
+        },
+        {
+          "pos": [
+            5,
+            1,
+            0
+          ],
+          "block": "minecraft:redstone_wall_torch",
+          "states": {
+            "facing": "east",
+            "lit": "true"
+          }
+        },
+        {
+          "pos": [
+            5,
+            0,
+            0
+          ],
+          "block": "minecraft:hopper",
+          "states": {
+            "facing": "down",
+            "enabled": "false"
+          }
+        },
+        {
+          "pos": [
+            5,
+            -1,
+            0
+          ],
+          "block": "minecraft:barrel",
+          "states": {}
+        },
+        {
+          "pos": [
+            2,
+            2,
+            0
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        },
+        {
+          "pos": [
+            3,
+            2,
+            0
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        },
+        {
+          "pos": [
+            4,
+            2,
+            0
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        },
+        {
+          "pos": [
+            1,
+            1,
+            1
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            2,
+            1,
+            1
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            3,
+            1,
+            1
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            4,
+            1,
+            1
+          ],
+          "block": "minecraft:stone",
+          "states": {}
+        },
+        {
+          "pos": [
+            0,
+            2,
+            1
+          ],
+          "block": "minecraft:hopper",
+          "states": {
+            "facing": "west",
+            "enabled": "true"
+          }
+        },
+        {
+          "pos": [
+            1,
+            2,
+            1
+          ],
+          "block": "minecraft:comparator",
+          "states": {
+            "facing": "west",
+            "mode": "compare",
+            "powered": "false"
+          }
+        },
+        {
+          "pos": [
+            5,
+            1,
+            1
+          ],
+          "block": "minecraft:redstone_wall_torch",
+          "states": {
+            "facing": "east",
+            "lit": "true"
+          }
+        },
+        {
+          "pos": [
+            5,
+            0,
+            1
+          ],
+          "block": "minecraft:hopper",
+          "states": {
+            "facing": "down",
+            "enabled": "false"
+          }
+        },
+        {
+          "pos": [
+            5,
+            -1,
+            1
+          ],
+          "block": "minecraft:barrel",
+          "states": {}
+        },
+        {
+          "pos": [
+            2,
+            2,
+            1
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        },
+        {
+          "pos": [
+            3,
+            2,
+            1
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        },
+        {
+          "pos": [
+            4,
+            2,
+            1
+          ],
+          "block": "minecraft:redstone_wire",
+          "states": {}
+        }
+      ]
+    }
+  ],
+  "events": {
+    "foreign": 20,
+    "one": 65,
+    "fill": 120
+  },
+  "reads": {
+    "rest": 12,
+    "foreign": 55,
+    "one": 105,
+    "full": 740
+  },
+  "ticks": 745,
+  "foreign": "minecraft:apple",
+  "marker": "minecraft:diamond"
+}

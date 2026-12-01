@@ -1,0 +1,428 @@
+{
+  "order": {
+    "target": "minecraft:egg",
+    "filler_stock": {
+      "minecraft:ender_pearl": 1,
+      "minecraft:paper": 3
+    },
+    "max_wire": 4
+  },
+  "status": "FEASIBLE_MODEL",
+  "by_wire_length": {
+    "1": {
+      "examined": 15,
+      "nominal": 0,
+      "isolated": 0
+    },
+    "2": {
+      "examined": 15,
+      "nominal": 1,
+      "isolated": 0
+    },
+    "3": {
+      "examined": 15,
+      "nominal": 1,
+      "isolated": 0
+    },
+    "4": {
+      "examined": 15,
+      "nominal": 1,
+      "isolated": 1
+    }
+  },
+  "selected": {
+    "wire": 4,
+    "target_preload": 15,
+    "target_capacity": 16,
+    "fillers": [
+      "minecraft:ender_pearl",
+      "minecraft:paper",
+      "minecraft:paper",
+      "minecraft:paper"
+    ],
+    "signal": {
+      "rest": 3,
+      "one": 4,
+      "full": 4
+    },
+    "endpoints": {
+      "rest": [
+        0,
+        0
+      ],
+      "one": [
+        1,
+        0
+      ],
+      "full": [
+        1,
+        0
+      ]
+    }
+  },
+  "nominal_only": {
+    "wire": 3,
+    "target_preload": 9,
+    "target_capacity": 16,
+    "fillers": [
+      "minecraft:ender_pearl",
+      "minecraft:paper",
+      "minecraft:paper",
+      "minecraft:paper"
+    ],
+    "signal": {
+      "rest": 2,
+      "one": 3,
+      "full": 4
+    },
+    "endpoints": {
+      "rest": [
+        0,
+        0
+      ],
+      "one": [
+        1,
+        0
+      ],
+      "full": [
+        2,
+        1
+      ]
+    }
+  },
+  "profile": "java-1.20.1",
+  "controls": {
+    "reference": {
+      "order": {
+        "target": "minecraft:cobblestone",
+        "filler_stock": {
+          "minecraft:paper": 4
+        },
+        "max_wire": 4
+      },
+      "status": "FEASIBLE_MODEL",
+      "by_wire_length": {
+        "1": {
+          "examined": 63,
+          "nominal": 0,
+          "isolated": 0
+        },
+        "2": {
+          "examined": 63,
+          "nominal": 1,
+          "isolated": 0
+        },
+        "3": {
+          "examined": 63,
+          "nominal": 1,
+          "isolated": 1
+        },
+        "4": {
+          "examined": 63,
+          "nominal": 0,
+          "isolated": 0
+        }
+      },
+      "selected": {
+        "wire": 3,
+        "target_preload": 41,
+        "target_capacity": 64,
+        "fillers": [
+          "minecraft:paper",
+          "minecraft:paper",
+          "minecraft:paper",
+          "minecraft:paper"
+        ],
+        "signal": {
+          "rest": 2,
+          "one": 3,
+          "full": 3
+        },
+        "endpoints": {
+          "rest": [
+            0,
+            0
+          ],
+          "one": [
+            1,
+            0
+          ],
+          "full": [
+            1,
+            0
+          ]
+        }
+      },
+      "nominal_only": {
+        "wire": 2,
+        "target_preload": 18,
+        "target_capacity": 64,
+        "fillers": [
+          "minecraft:paper",
+          "minecraft:paper",
+          "minecraft:paper",
+          "minecraft:paper"
+        ],
+        "signal": {
+          "rest": 1,
+          "one": 2,
+          "full": 3
+        },
+        "endpoints": {
+          "rest": [
+            0,
+            0
+          ],
+          "one": [
+            1,
+            0
+          ],
+          "full": [
+            2,
+            1
+          ]
+        }
+      }
+    },
+    "requested": {
+      "order": {
+        "target": "minecraft:egg",
+        "filler_stock": {
+          "minecraft:ender_pearl": 1,
+          "minecraft:paper": 3
+        },
+        "max_wire": 4
+      },
+      "status": "FEASIBLE_MODEL",
+      "by_wire_length": {
+        "1": {
+          "examined": 15,
+          "nominal": 0,
+          "isolated": 0
+        },
+        "2": {
+          "examined": 15,
+          "nominal": 1,
+          "isolated": 0
+        },
+        "3": {
+          "examined": 15,
+          "nominal": 1,
+          "isolated": 0
+        },
+        "4": {
+          "examined": 15,
+          "nominal": 1,
+          "isolated": 1
+        }
+      },
+      "selected": {
+        "wire": 4,
+        "target_preload": 15,
+        "target_capacity": 16,
+        "fillers": [
+          "minecraft:ender_pearl",
+          "minecraft:paper",
+          "minecraft:paper",
+          "minecraft:paper"
+        ],
+        "signal": {
+          "rest": 3,
+          "one": 4,
+          "full": 4
+        },
+        "endpoints": {
+          "rest": [
+            0,
+            0
+          ],
+          "one": [
+            1,
+            0
+          ],
+          "full": [
+            1,
+            0
+          ]
+        }
+      },
+      "nominal_only": {
+        "wire": 3,
+        "target_preload": 9,
+        "target_capacity": 16,
+        "fillers": [
+          "minecraft:ender_pearl",
+          "minecraft:paper",
+          "minecraft:paper",
+          "minecraft:paper"
+        ],
+        "signal": {
+          "rest": 2,
+          "one": 3,
+          "full": 4
+        },
+        "endpoints": {
+          "rest": [
+            0,
+            0
+          ],
+          "one": [
+            1,
+            0
+          ],
+          "full": [
+            2,
+            1
+          ]
+        }
+      }
+    },
+    "shorter": {
+      "order": {
+        "target": "minecraft:egg",
+        "filler_stock": {
+          "minecraft:ender_pearl": 1,
+          "minecraft:paper": 3
+        },
+        "max_wire": 3
+      },
+      "status": "UNSAT",
+      "by_wire_length": {
+        "1": {
+          "examined": 15,
+          "nominal": 0,
+          "isolated": 0
+        },
+        "2": {
+          "examined": 15,
+          "nominal": 1,
+          "isolated": 0
+        },
+        "3": {
+          "examined": 15,
+          "nominal": 1,
+          "isolated": 0
+        }
+      },
+      "selected": null,
+      "nominal_only": {
+        "wire": 3,
+        "target_preload": 9,
+        "target_capacity": 16,
+        "fillers": [
+          "minecraft:ender_pearl",
+          "minecraft:paper",
+          "minecraft:paper",
+          "minecraft:paper"
+        ],
+        "signal": {
+          "rest": 2,
+          "one": 3,
+          "full": 4
+        },
+        "endpoints": {
+          "rest": [
+            0,
+            0
+          ],
+          "one": [
+            1,
+            0
+          ],
+          "full": [
+            2,
+            1
+          ]
+        }
+      }
+    },
+    "replacement_stock": {
+      "order": {
+        "target": "minecraft:egg",
+        "filler_stock": {
+          "minecraft:paper": 4
+        },
+        "max_wire": 3
+      },
+      "status": "FEASIBLE_MODEL",
+      "by_wire_length": {
+        "1": {
+          "examined": 15,
+          "nominal": 0,
+          "isolated": 0
+        },
+        "2": {
+          "examined": 15,
+          "nominal": 1,
+          "isolated": 0
+        },
+        "3": {
+          "examined": 15,
+          "nominal": 1,
+          "isolated": 1
+        }
+      },
+      "selected": {
+        "wire": 3,
+        "target_preload": 10,
+        "target_capacity": 16,
+        "fillers": [
+          "minecraft:paper",
+          "minecraft:paper",
+          "minecraft:paper",
+          "minecraft:paper"
+        ],
+        "signal": {
+          "rest": 2,
+          "one": 3,
+          "full": 3
+        },
+        "endpoints": {
+          "rest": [
+            0,
+            0
+          ],
+          "one": [
+            1,
+            0
+          ],
+          "full": [
+            1,
+            0
+          ]
+        }
+      },
+      "nominal_only": {
+        "wire": 2,
+        "target_preload": 4,
+        "target_capacity": 16,
+        "fillers": [
+          "minecraft:paper",
+          "minecraft:paper",
+          "minecraft:paper",
+          "minecraft:paper"
+        ],
+        "signal": {
+          "rest": 1,
+          "one": 2,
+          "full": 3
+        },
+        "endpoints": {
+          "rest": [
+            0,
+            0
+          ],
+          "one": [
+            1,
+            0
+          ],
+          "full": [
+            2,
+            1
+          ]
+        }
+      }
+    }
+  },
+  "scope": "Two parallel dust strips, one target stack, and four occupied single-item filler slots absent from inflow."
+}

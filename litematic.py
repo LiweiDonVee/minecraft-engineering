@@ -58,7 +58,7 @@ def load(path):
     with gzip.open(path, "rb") as file:
         encoded = file.read(MAX_NBT_BYTES + 1)
     if len(encoded) > MAX_NBT_BYTES:
-        raise ValueError("Litematic exceeds benchmark size limit")
+        raise ValueError("Compressed NBT exceeds the supported size limit")
     reader = Reader(encoded)
     if reader.number("B") != 10:
         raise ValueError("Expected a single NBT compound")

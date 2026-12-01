@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "profile": "mce-companions-java-1.20.1-fabric",
+  "dimension": "minecraft:overworld",
+  "plan_sha256": "4fd10676ca288176c86dcfea0a551876672a99bd9fee771c9d70b18211556b18",
+  "storage_sha256": "e208ada4eefb4d7382ae2eeff83718eb1b1d557f5878e856eecbcdf2eba7a8f6",
+  "item": "minecraft:smooth_stone",
+  "begin_tick": 2,
+  "end_tick": 4202,
+  "elapsed_ticks": 4200,
+  "requested_ticks": 4200,
+  "total_before": 0,
+  "total_after": 37,
+  "total_delta": 37,
+  "outlets": [
+    {
+      "position": [
+        96,
+        80,
+        97
+      ],
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    {
+      "position": [
+        97,
+        80,
+        97
+      ],
+      "before": 0,
+      "after": 37,
+      "delta": 37
+    }
+  ],
+  "server": {
+    "status": "PASS",
+    "profile": "mce-companions-java-1.20.1-fabric",
+    "side": "server",
+    "pins": {
+      "carpet": "MATCH"
+    },
+    "wrong_side": [],
+    "extra_ids": [],
+    "unrecognized_files": []
+  },
+  "submitted_items": 37
+}

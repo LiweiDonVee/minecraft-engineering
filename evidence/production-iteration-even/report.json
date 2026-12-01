@@ -1,0 +1,514 @@
+{
+  "status": "READY",
+  "order": {
+    "quantity": 12,
+    "deadline_gt": 1700,
+    "max_furnaces": 4
+  },
+  "baseline": "double-wall",
+  "incumbent": "double-wall",
+  "frontier": [
+    "double-wall",
+    "merge0-wall"
+  ],
+  "objectives": {
+    "blocks": "min",
+    "horizontal_area": "min",
+    "output_slots": "max",
+    "first_gt": "min",
+    "last_gt": "min",
+    "recovered_last_gt": "min",
+    "fault_on_time": "max"
+  },
+  "measurements": {
+    "double-wall": {
+      "status": "PASS",
+      "metrics": {
+        "blocks": [
+          26
+        ],
+        "horizontal_area": [
+          8
+        ],
+        "output_slots": [
+          54
+        ],
+        "first_gt": [
+          427,
+          427
+        ],
+        "last_gt": [
+          1427,
+          1427
+        ],
+        "recovered_last_gt": [
+          1988,
+          1988
+        ],
+        "fault_on_time": [
+          10,
+          10
+        ]
+      },
+      "failed_checks": [],
+      "tail_lanes": {
+        "normal": [
+          0,
+          1
+        ],
+        "blocked": [
+          0
+        ],
+        "normal-repeat": [
+          0,
+          1
+        ],
+        "blocked-repeat": [
+          0
+        ]
+      },
+      "paired_trials": [
+        {
+          "normal": {
+            "first_gt": 427,
+            "last_gt": 1427,
+            "delivered": 12,
+            "received_by_deadline": 12,
+            "model_last_gt": 1448,
+            "last_error_gt": -21
+          },
+          "blocked": {
+            "first_gt": 427,
+            "last_gt": 1988,
+            "delivered": 12,
+            "received_by_deadline": 10,
+            "model_last_gt": 2002,
+            "last_error_gt": -14,
+            "diagnosis": {
+              "code": "TRANSFER_LOCKED_WITH_UPSTREAM_OUTPUT",
+              "lane": 0,
+              "transfer": "middle0",
+              "position": [
+                0,
+                3,
+                0
+              ],
+              "first_observed_gt": 609,
+              "max_waiting_stone": 3,
+              "unlock_gt": 1170
+            },
+            "first_unblocked_lane_output_during_fault_gt": 619
+          }
+        },
+        {
+          "normal": {
+            "first_gt": 427,
+            "last_gt": 1427,
+            "delivered": 12,
+            "received_by_deadline": 12,
+            "model_last_gt": 1448,
+            "last_error_gt": -21
+          },
+          "blocked": {
+            "first_gt": 427,
+            "last_gt": 1988,
+            "delivered": 12,
+            "received_by_deadline": 10,
+            "model_last_gt": 2002,
+            "last_error_gt": -14,
+            "diagnosis": {
+              "code": "TRANSFER_LOCKED_WITH_UPSTREAM_OUTPUT",
+              "lane": 0,
+              "transfer": "middle0",
+              "position": [
+                0,
+                3,
+                0
+              ],
+              "first_observed_gt": 609,
+              "max_waiting_stone": 3,
+              "unlock_gt": 1170
+            },
+            "first_unblocked_lane_output_during_fault_gt": 619
+          }
+        }
+      ],
+      "evidence": "measurements/double-wall/attempt-001"
+    },
+    "merge0-wall": {
+      "status": "PASS",
+      "metrics": {
+        "blocks": [
+          25
+        ],
+        "horizontal_area": [
+          8
+        ],
+        "output_slots": [
+          27
+        ],
+        "first_gt": [
+          427,
+          427
+        ],
+        "last_gt": [
+          1434,
+          1434
+        ],
+        "recovered_last_gt": [
+          1988,
+          1988
+        ],
+        "fault_on_time": [
+          10,
+          10
+        ]
+      },
+      "failed_checks": [],
+      "tail_lanes": {
+        "normal": [
+          0
+        ],
+        "blocked": [
+          0
+        ],
+        "normal-repeat": [
+          0
+        ],
+        "blocked-repeat": [
+          0
+        ]
+      },
+      "paired_trials": [
+        {
+          "normal": {
+            "first_gt": 427,
+            "last_gt": 1434,
+            "delivered": 12,
+            "received_by_deadline": 12,
+            "model_last_gt": 1448,
+            "last_error_gt": -14
+          },
+          "blocked": {
+            "first_gt": 427,
+            "last_gt": 1988,
+            "delivered": 12,
+            "received_by_deadline": 10,
+            "model_last_gt": 2002,
+            "last_error_gt": -14,
+            "diagnosis": {
+              "code": "TRANSFER_LOCKED_WITH_UPSTREAM_OUTPUT",
+              "lane": 0,
+              "transfer": "middle0",
+              "position": [
+                0,
+                3,
+                0
+              ],
+              "first_observed_gt": 609,
+              "max_waiting_stone": 3,
+              "unlock_gt": 1170
+            },
+            "first_unblocked_lane_output_during_fault_gt": 619
+          }
+        },
+        {
+          "normal": {
+            "first_gt": 427,
+            "last_gt": 1434,
+            "delivered": 12,
+            "received_by_deadline": 12,
+            "model_last_gt": 1448,
+            "last_error_gt": -14
+          },
+          "blocked": {
+            "first_gt": 427,
+            "last_gt": 1988,
+            "delivered": 12,
+            "received_by_deadline": 10,
+            "model_last_gt": 2002,
+            "last_error_gt": -14,
+            "diagnosis": {
+              "code": "TRANSFER_LOCKED_WITH_UPSTREAM_OUTPUT",
+              "lane": 0,
+              "transfer": "middle0",
+              "position": [
+                0,
+                3,
+                0
+              ],
+              "first_observed_gt": 609,
+              "max_waiting_stone": 3,
+              "unlock_gt": 1170
+            },
+            "first_unblocked_lane_output_during_fault_gt": 619
+          }
+        }
+      ],
+      "evidence": "measurements/merge0-wall/attempt-001"
+    },
+    "merge1-wall": {
+      "status": "PASS",
+      "metrics": {
+        "blocks": [
+          25
+        ],
+        "horizontal_area": [
+          8
+        ],
+        "output_slots": [
+          27
+        ],
+        "first_gt": [
+          427,
+          427
+        ],
+        "last_gt": [
+          1435,
+          1435
+        ],
+        "recovered_last_gt": [
+          1995,
+          1995
+        ],
+        "fault_on_time": [
+          10,
+          10
+        ]
+      },
+      "failed_checks": [],
+      "tail_lanes": {
+        "normal": [
+          1
+        ],
+        "blocked": [
+          1
+        ],
+        "normal-repeat": [
+          1
+        ],
+        "blocked-repeat": [
+          1
+        ]
+      },
+      "paired_trials": [
+        {
+          "normal": {
+            "first_gt": 427,
+            "last_gt": 1435,
+            "delivered": 12,
+            "received_by_deadline": 12,
+            "model_last_gt": 1448,
+            "last_error_gt": -13
+          },
+          "blocked": {
+            "first_gt": 427,
+            "last_gt": 1995,
+            "delivered": 12,
+            "received_by_deadline": 10,
+            "model_last_gt": 2002,
+            "last_error_gt": -7,
+            "diagnosis": {
+              "code": "TRANSFER_LOCKED_WITH_UPSTREAM_OUTPUT",
+              "lane": 0,
+              "transfer": "middle0",
+              "position": [
+                0,
+                3,
+                0
+              ],
+              "first_observed_gt": 609,
+              "max_waiting_stone": 3,
+              "unlock_gt": 1170
+            },
+            "first_unblocked_lane_output_during_fault_gt": 619
+          }
+        },
+        {
+          "normal": {
+            "first_gt": 427,
+            "last_gt": 1435,
+            "delivered": 12,
+            "received_by_deadline": 12,
+            "model_last_gt": 1448,
+            "last_error_gt": -13
+          },
+          "blocked": {
+            "first_gt": 427,
+            "last_gt": 1995,
+            "delivered": 12,
+            "received_by_deadline": 10,
+            "model_last_gt": 2002,
+            "last_error_gt": -7,
+            "diagnosis": {
+              "code": "TRANSFER_LOCKED_WITH_UPSTREAM_OUTPUT",
+              "lane": 0,
+              "transfer": "middle0",
+              "position": [
+                0,
+                3,
+                0
+              ],
+              "first_observed_gt": 609,
+              "max_waiting_stone": 3,
+              "unlock_gt": 1170
+            },
+            "first_unblocked_lane_output_during_fault_gt": 619
+          }
+        }
+      ],
+      "evidence": "measurements/merge1-wall/attempt-001"
+    }
+  },
+  "rounds": [
+    {
+      "before": "double-wall",
+      "after": "double-wall",
+      "complete": true,
+      "decisions": [
+        {
+          "id": "merge0-wall",
+          "parent": "double-wall",
+          "edit": "output_route",
+          "against": "double-wall",
+          "relation": "TRADEOFF",
+          "deltas": {
+            "blocks": [
+              -1
+            ],
+            "horizontal_area": [
+              0
+            ],
+            "output_slots": [
+              -27
+            ],
+            "first_gt": [
+              0,
+              0
+            ],
+            "last_gt": [
+              7,
+              7
+            ],
+            "recovered_last_gt": [
+              0,
+              0
+            ],
+            "fault_on_time": [
+              0,
+              0
+            ]
+          },
+          "adopted": false,
+          "parent_comparison": {
+            "relation": "TRADEOFF",
+            "deltas": {
+              "blocks": [
+                -1
+              ],
+              "horizontal_area": [
+                0
+              ],
+              "output_slots": [
+                -27
+              ],
+              "first_gt": [
+                0,
+                0
+              ],
+              "last_gt": [
+                7,
+                7
+              ],
+              "recovered_last_gt": [
+                0,
+                0
+              ],
+              "fault_on_time": [
+                0,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "id": "merge1-wall",
+          "parent": "double-wall",
+          "edit": "output_route",
+          "against": "double-wall",
+          "relation": "TRADEOFF",
+          "deltas": {
+            "blocks": [
+              -1
+            ],
+            "horizontal_area": [
+              0
+            ],
+            "output_slots": [
+              -27
+            ],
+            "first_gt": [
+              0,
+              0
+            ],
+            "last_gt": [
+              8,
+              8
+            ],
+            "recovered_last_gt": [
+              7,
+              7
+            ],
+            "fault_on_time": [
+              0,
+              0
+            ]
+          },
+          "adopted": false,
+          "parent_comparison": {
+            "relation": "TRADEOFF",
+            "deltas": {
+              "blocks": [
+                -1
+              ],
+              "horizontal_area": [
+                0
+              ],
+              "output_slots": [
+                -27
+              ],
+              "first_gt": [
+                0,
+                0
+              ],
+              "last_gt": [
+                8,
+                8
+              ],
+              "recovered_last_gt": [
+                7,
+                7
+              ],
+              "fault_on_time": [
+                0,
+                0
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "next_candidates": [
+    {
+      "id": "double-top",
+      "parent": "double-wall",
+      "edit": "lever_mount"
+    },
+    {
+      "id": "merge0-top",
+      "parent": "merge0-wall",
+      "edit": "lever_mount"
+    }
+  ]
+}

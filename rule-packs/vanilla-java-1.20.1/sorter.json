@@ -1,0 +1,23 @@
+{
+  "profile": "java-1.20.1",
+  "hopper_slots": 5,
+  "fullness_units": 64,
+  "comparator_fullness_scale": 14,
+  "comparator_nonempty_bonus": 1,
+  "wire_edge_loss": 1,
+  "max_stack": {
+    "minecraft:cobblestone": 64,
+    "minecraft:paper": 64,
+    "minecraft:stick": 64,
+    "minecraft:string": 64,
+    "minecraft:egg": 16,
+    "minecraft:ender_pearl": 16,
+    "minecraft:snowball": 16
+  },
+  "source": {
+    "server_sha1": "84194a2f286ef7c14ed7ce0090dba59902951553",
+    "comparator": "net.minecraft.world.inventory.AbstractContainerMenu#getRedstoneSignalFromContainer",
+    "wire": "net.minecraft.world.level.block.RedStoneWireBlock#calculateTargetStrength",
+    "reference": "https://www.minecraft.net/en-us/article/taking-inventory--redstone-comparator"
+  }
+}

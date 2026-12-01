@@ -1,0 +1,113 @@
+{
+  "profile": "mce-companions-java-1.20.1-fabric",
+  "dimension": "minecraft:overworld",
+  "origin": [
+    96,
+    80,
+    96
+  ],
+  "size": [
+    2,
+    7,
+    3
+  ],
+  "blocks": 26,
+  "schematic": "mce-selected.litematic",
+  "source_sha256": "020f50c9e578390ae3bc8d4d7ef488afc714795aa107d4cf56dc4a87e8f0c1ec",
+  "schematic_sha256": "d283bf4deecc9943b15ce57b3872ecb35576973e7149d43f9519dab8fe1b7384",
+  "output_item": "minecraft:smooth_stone",
+  "warp_ticks": 4200,
+  "output_blocks": [
+    [
+      96,
+      80,
+      97
+    ],
+    [
+      97,
+      80,
+      97
+    ]
+  ],
+  "waypoints": [
+    {
+      "role": "overview",
+      "camera": [
+        97.0,
+        89.0,
+        91.5
+      ],
+      "command": "/fctp 97.0 89.0 91.5"
+    },
+    {
+      "role": "source",
+      "target": [
+        96,
+        86,
+        97
+      ],
+      "camera": [
+        96.5,
+        86.5,
+        93.5
+      ],
+      "command": "/fctp 96.5 86.5 93.5"
+    },
+    {
+      "role": "fuelA",
+      "target": [
+        96,
+        85,
+        98
+      ],
+      "camera": [
+        96.5,
+        85.5,
+        93.5
+      ],
+      "command": "/fctp 96.5 85.5 93.5"
+    },
+    {
+      "role": "fuelB",
+      "target": [
+        96,
+        83,
+        98
+      ],
+      "camera": [
+        96.5,
+        83.5,
+        93.5
+      ],
+      "command": "/fctp 96.5 83.5 93.5"
+    },
+    {
+      "role": "output",
+      "target": [
+        96,
+        80,
+        97
+      ],
+      "camera": [
+        96.5,
+        80.5,
+        93.5
+      ],
+      "command": "/fctp 96.5 80.5 93.5"
+    },
+    {
+      "role": "control",
+      "target": [
+        96,
+        84,
+        96
+      ],
+      "camera": [
+        96.5,
+        84.5,
+        93.5
+      ],
+      "command": "/fctp 96.5 84.5 93.5"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "status": "PASS",
+  "requested_status": "FEASIBLE_MODEL",
+  "requested_probe": "selected",
+  "checks": {
+    "profile": true,
+    "fixture": true,
+    "native_test": true,
+    "cap:reference": true,
+    "clock:reference": true,
+    "inventory:reference": true,
+    "feed:reference": true,
+    "reference:rest": true,
+    "reference:foreign": true,
+    "reference:one": true,
+    "reference:full": true,
+    "neighbor_event:reference": true,
+    "cap:requested": true,
+    "clock:requested": true,
+    "inventory:requested": true,
+    "feed:requested": true,
+    "requested:rest": true,
+    "requested:foreign": true,
+    "requested:one": true,
+    "requested:full": true,
+    "neighbor_event:requested": true,
+    "cap:shorter": true,
+    "clock:shorter": true,
+    "inventory:shorter": true,
+    "feed:shorter": true,
+    "shorter:rest": true,
+    "shorter:foreign": true,
+    "shorter:one": true,
+    "shorter:full": true,
+    "neighbor_event:shorter": true,
+    "cap:replacement_stock": true,
+    "clock:replacement_stock": true,
+    "inventory:replacement_stock": true,
+    "feed:replacement_stock": true,
+    "replacement_stock:rest": true,
+    "replacement_stock:foreign": true,
+    "replacement_stock:one": true,
+    "replacement_stock:full": true,
+    "neighbor_event:replacement_stock": true
+  },
+  "trials": {
+    "reference": {
+      "modeled_status": "FEASIBLE_MODEL",
+      "wire": 3,
+      "preload": 41,
+      "filters": {
+        "rest": {
+          "target": [
+            41,
+            41
+          ],
+          "comparator": [
+            2,
+            2
+          ],
+          "endpoint": [
+            0,
+            0
+          ],
+          "witnessOut": [
+            0,
+            0
+          ]
+        },
+        "foreign": {
+          "target": [
+            41,
+            41
+          ],
+          "comparator": [
+            2,
+            2
+          ],
+          "endpoint": [
+            0,
+            0
+          ],
+          "witnessOut": [
+            0,
+            0
+          ]
+        },
+        "one": {
+          "target": [
+            42,
+            41
+          ],
+          "comparator": [
+            3,
+            2
+          ],
+          "endpoint": [
+            1,
+            0
+          ],
+          "witnessOut": [
+            1,
+            0
+          ]
+        },
+        "full": {
+          "target": [
+            64,
+            41
+          ],
+          "comparator": [
+            3,
+            2
+          ],
+          "endpoint": [
+            1,
+            0
+          ],
+          "witnessOut": [
+            1,
+            0
+          ]
+        }
+      },
+      "first_neighbor_receipt_gt": null
+    },
+    "requested": {
+      "modeled_status": "FEASIBLE_MODEL",
+      "wire": 4,
+      "preload": 15,
+      "filters": {
+        "rest": {
+          "target": [
+            15,
+            15
+          ],
+          "comparator": [
+            3,
+            3
+          ],
+          "endpoint": [
+            0,
+            0
+          ],
+          "witnessOut": [
+            0,
+            0
+          ]
+        },
+        "foreign": {
+          "target": [
+            15,
+            15
+          ],
+          "comparator": [
+            3,
+            3
+          ],
+          "endpoint": [
+            0,
+            0
+          ],
+          "witnessOut": [
+            0,
+            0
+          ]
+        },
+        "one": {
+          "target": [
+            16,
+            15
+          ],
+          "comparator": [
+            4,
+            3
+          ],
+          "endpoint": [
+            1,
+            0
+          ],
+          "witnessOut": [
+            1,
+            0
+          ]
+        },
+        "full": {
+          "target": [
+            16,
+            15
+          ],
+          "comparator": [
+            4,
+            3
+          ],
+          "endpoint": [
+            1,
+            0
+          ],
+          "witnessOut": [
+            1,
+            0
+          ]
+        }
+      },
+      "first_neighbor_receipt_gt": null
+    },
+    "shorter": {
+      "modeled_status": "UNSAT",
+      "wire": 3,
+      "preload": 9,
+      "filters": {
+        "rest": {
+          "target": [
+            9,
+            9
+          ],
+          "comparator": [
+            2,
+            2
+          ],
+          "endpoint": [
+            0,
+            0
+          ],
+          "witnessOut": [
+            0,
+            0
+          ]
+        },
+        "foreign": {
+          "target": [
+            9,
+            9
+          ],
+          "comparator": [
+            2,
+            2
+          ],
+          "endpoint": [
+            0,
+            0
+          ],
+          "witnessOut": [
+            0,
+            0
+          ]
+        },
+        "one": {
+          "target": [
+            10,
+            9
+          ],
+          "comparator": [
+            3,
+            2
+          ],
+          "endpoint": [
+            1,
+            0
+          ],
+          "witnessOut": [
+            1,
+            0
+          ]
+        },
+        "full": {
+          "target": [
+            16,
+            9
+          ],
+          "comparator": [
+            4,
+            2
+          ],
+          "endpoint": [
+            2,
+            1
+          ],
+          "witnessOut": [
+            1,
+            1
+          ]
+        }
+      },
+      "first_neighbor_receipt_gt": 141
+    },
+    "replacement_stock": {
+      "modeled_status": "FEASIBLE_MODEL",
+      "wire": 3,
+      "preload": 10,
+      "filters": {
+        "rest": {
+          "target": [
+            10,
+            10
+          ],
+          "comparator": [
+            2,
+            2
+          ],
+          "endpoint": [
+            0,
+            0
+          ],
+          "witnessOut": [
+            0,
+            0
+          ]
+        },
+        "foreign": {
+          "target": [
+            10,
+            10
+          ],
+          "comparator": [
+            2,
+            2
+          ],
+          "endpoint": [
+            0,
+            0
+          ],
+          "witnessOut": [
+            0,
+            0
+          ]
+        },
+        "one": {
+          "target": [
+            11,
+            10
+          ],
+          "comparator": [
+            3,
+            2
+          ],
+          "endpoint": [
+            1,
+            0
+          ],
+          "witnessOut": [
+            1,
+            0
+          ]
+        },
+        "full": {
+          "target": [
+            16,
+            10
+          ],
+          "comparator": [
+            3,
+            2
+          ],
+          "endpoint": [
+            1,
+            0
+          ],
+          "witnessOut": [
+            1,
+            0
+          ]
+        }
+      },
+      "first_neighbor_receipt_gt": null
+    }
+  },
+  "header": {
+    "fixtureSha256": "8e5c2f9f540fb0ef50016edbff100b4ce2324521c76ce15e5c1e82e3861259a6",
+    "game": "1.20.1",
+    "type": "header",
+    "design": "sorter-overflow",
+    "phase": "sample after any inlet stimulus",
+    "mods": {
+      "minecraft": "1.20.1",
+      "fabric-resource-loader-v0": "0.11.10+1802ada577",
+      "mixinextras": "0.4.1",
+      "java": "17",
+      "mce_test_fixture": "0.1.0",
+      "fabricloader": "0.16.10",
+      "fabric-gametest-api-v1": "1.2.13+1802ada577",
+      "fabric-api-base": "0.4.31+1802ada577"
+    }
+  },
+  "trace_sha256": "45a895d6aa24804a308d0c4d0b179bde7747f79f0c0ea0873374ba6132c3bac9"
+}

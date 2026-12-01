@@ -1,0 +1,5 @@
+{
+  "target": "minecraft:egg",
+  "filler_stock": {"minecraft:paper": 3, "minecraft:ender_pearl": 1},
+  "max_wire": 4
+}

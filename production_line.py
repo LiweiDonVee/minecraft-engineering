@@ -160,18 +160,8 @@ def diagnose_transfers(samples, channels, containers):
     return diagnoses
 
 
-def assess(directory):
+def read_native(directory):
     fixture_path = directory / "fixture.json"
-    fixture = evidence.load_json(fixture_path)
-    plan = evidence.load_json(directory / "layout-result.json")
-    expected_fixture, expected_plan = prepare(CASE, fixture["order"])
-    if (fixture, plan) != (expected_fixture, expected_plan):
-        raise ValueError("The saved order, rules and layout no longer match the registered production planner")
-    if not plan["selected"]:
-        report = {"status": plan["status"], "game_test": "NOT_RUN", "order": plan["order"], "candidates": plan["candidates"]}
-        evidence.write_json(directory / "report.json", report)
-        return report
-
     trace_path = directory / "game.jsonl"
     rows = [json.loads(line) for line in trace_path.read_bytes().splitlines()]
     header, = [row for row in rows if row["type"] == "header"]
@@ -181,6 +171,11 @@ def assess(directory):
                                 and header["design"] == CASE and header["fixtureSha256"] == evidence.sha256(fixture_path)),
         "native_gametest": len(tests) == 1 and not any(tests[0].find(tag) is not None for tag in ("failure", "error", "skipped")),
     }
+    return header, rows, checks
+
+
+def measure(fixture, plan, rows, suffix=""):
+    checks = {}
     trials = {}
     quantity = plan["order"]["quantity"]
     deadline = plan["order"]["deadline_gt"]
@@ -189,8 +184,9 @@ def assess(directory):
     fault = fixture["fault"]
     expected_states = {b["id"]: {"block": b["block"], "properties": b["states"]} for b in fixture["blocks"]}
     for mode in ("normal", "blocked"):
-        placed, = [r for r in rows if r.get("mode") == mode and r["type"] == "placements"]
-        samples = [r for r in rows if r.get("mode") == mode and r["type"] == "sample"]
+        label = mode + suffix
+        placed, = [r for r in rows if r.get("mode") == label and r["type"] == "placements"]
+        samples = [r for r in rows if r.get("mode") == label and r["type"] == "sample"]
         initial, final = samples[0], samples[-1]
         checks[f"placed:{mode}"] = placed["blocks"] == expected_states and placed["portsAccessible"]
         checks[f"clock:{mode}"] = (initial["tick"] == 0 and final["tick"] == fixture["ticks"]
@@ -238,9 +234,27 @@ def assess(directory):
     checks["normal_deadline"] = normal["last_gt"] is not None and normal["last_gt"] <= deadline
     if normal["last_gt"] is not None:
         checks["ideal_bound"] = normal["last_gt"] >= plan["selected"]["ideal_lower_bound_gt"]
+    return checks, trials
+
+
+def assess(directory):
+    fixture = evidence.load_json(directory / "fixture.json")
+    plan = evidence.load_json(directory / "layout-result.json")
+    expected_fixture, expected_plan = prepare(CASE, fixture["order"])
+    if (fixture, plan) != (expected_fixture, expected_plan):
+        raise ValueError("The saved order, rules and layout no longer match the registered production planner")
+    if not plan["selected"]:
+        report = {"status": plan["status"], "game_test": "NOT_RUN", "order": plan["order"], "candidates": plan["candidates"]}
+        evidence.write_json(directory / "report.json", report)
+        return report
+
+    header, rows, native_checks = read_native(directory)
+    checks, trials = measure(fixture, plan, rows)
+    checks = {**native_checks, **checks}
+    ports = fixture["ports"]
     report = {"status": "PASS" if all(checks.values()) else "FAIL", "order": plan["order"], "checks": checks,
               "furnaces": plan["selected"]["furnaces"], "trials": trials, "header": header,
-              "trace_sha256": evidence.sha256(trace_path)}
+              "trace_sha256": evidence.sha256(directory / "game.jsonl")}
     if report["status"] == "PASS":
         litematic.export(directory / BLUEPRINT, "MCE Smooth Stone Line", fixture["blocks"],
                         "Verified Java 1.20.1 smooth stone line. See build.json for ports and minimum corner.")

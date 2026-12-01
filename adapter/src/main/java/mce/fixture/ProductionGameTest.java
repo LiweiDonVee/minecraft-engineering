@@ -36,7 +36,8 @@ final class ProductionGameTest {
     private record Fault(int lane, int start_gt, int end_gt) {}
     private record Fixture(String name, int ticks, int quantity, int fuelPerPort, List<String> items,
                            List<BuildBlock> blocks, Map<String, int[]> containers, List<Channel> channels,
-                           Map<String, List<String>> ports, Fault fault) {}
+                           Map<String, List<String>> ports, Fault fault, List<Site> sites) {}
+    private record Site(String mode, int[] origin) {}
     private record Snapshot(Map<String, List<Integer>> stock, List<Boolean> transferEnabled) {}
 
     private static final class Line {
@@ -97,7 +98,7 @@ final class ProductionGameTest {
 
         private void observe(int tick, List<Object> trace) {
             var fault = fixture.fault();
-            if (mode.equals("blocked") && (tick == fault.start_gt() || tick == fault.end_gt())) {
+            if (mode.startsWith("blocked") && (tick == fault.start_gt() || tick == fault.end_gt())) {
                 var leverPos = at(fixture.channels().get(fault.lane()).leverPos());
                 var state = world.getBlockState(leverPos);
                 if (!(state.getBlock() instanceof LeverBlock lever)) {
@@ -140,8 +141,13 @@ final class ProductionGameTest {
     static void replay(GameTestHelper test, JsonObject document, Path output, String fixtureHash) {
         var fixture = JSON.fromJson(document, Fixture.class);
         var world = test.getLevel();
-        var lines = List.of(new Line(fixture, world, "normal", new BlockPos(98, 96, 98)),
-                            new Line(fixture, world, "blocked", new BlockPos(162, 96, 98)));
+        var sites = fixture.sites() == null
+            ? List.of(new Site("normal", new int[] {98, 96, 98}), new Site("blocked", new int[] {162, 96, 98}))
+            : fixture.sites();
+        var lines = sites.stream().map(site -> {
+            int[] position = site.origin();
+            return new Line(fixture, world, site.mode(), new BlockPos(position[0], position[1], position[2]));
+        }).toList();
         List<Object> trace = new ArrayList<>();
         trace.add(Map.of("type", "header", "design", fixture.name(), "game", SharedConstants.getCurrentVersion().getName(),
             "fixtureSha256", fixtureHash, "phase", "every game tick after any external input change; store changes and 100-tick checkpoints",

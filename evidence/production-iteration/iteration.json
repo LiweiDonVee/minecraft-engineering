@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "order": {
+    "quantity": 37,
+    "deadline_gt": 4100,
+    "max_furnaces": 4
+  },
+  "protocol_sha256": "fbbe14d186126ef5b25fdf38f1075431bbca2c13047a10f8985cc33efd7cd702",
+  "rounds": [
+    [
+      {
+        "id": "merge0-wall",
+        "parent": "double-wall",
+        "edit": "output_route"
+      },
+      {
+        "id": "merge1-wall",
+        "parent": "double-wall",
+        "edit": "output_route"
+      }
+    ],
+    [
+      {
+        "id": "double-top",
+        "parent": "double-wall",
+        "edit": "lever_mount"
+      },
+      {
+        "id": "merge0-top",
+        "parent": "merge0-wall",
+        "edit": "lever_mount"
+      }
+    ],
+    [
+      {
+        "id": "merge1-top",
+        "parent": "double-top",
+        "edit": "output_route"
+      }
+    ]
+  ]
+}

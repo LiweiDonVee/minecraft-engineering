@@ -12,6 +12,12 @@
 - [四炉投影](evidence/production-tight/smooth-stone.litematic) · [两炉投影](evidence/production-economy/smooth-stone.litematic)
 - [四炉原始证据](evidence/production-tight) · [两炉原始证据](evidence/production-economy) · [37 件独立订单](evidence/production-holdout)
 
+同一订单还可用 `iterate` 对出口汇流和检修结构连续改版。三轮实机对照把 37 件产线的占地从 8 格减到 6 格，并保留首件、末件、检修恢复和出货容量。 [迭代流程与续跑命令](docs/design-iteration.md)
+
+## 在游戏里巡检和测产
+
+`companions bundle` 从实机验收过的方案打包 Litematica 投影、自由相机站位和 Carpet 出货测点。Java 1.20.1 提供独立 Freecam 和 Tweakeroo 两种客户端实例，均可用 MiniHUD 对照同一组坐标。 [安装和实测指南](docs/companions.md)
+
 ## 运行
 
 Python 3.10 或更新版本可运行规划与证据复算，均使用标准库。
@@ -39,8 +45,9 @@ python mce.py replay smooth-stone-line --out runs/first-order
 | 三村民刷铁 | `iron-farm-screen`、`iron-farm` | [原图来源与实测说明](docs/iron-farm.md)，全套回放需原作者对照文件 |
 | Create 压制工位 | `create-press`、`create-press-overload` | 模型可离线运行，[实机安装与回放](docs/create-press.md) |
 | 漏斗、物品运输和炉供料 | `hopper-alignment`、`transport-dimensions`、`furnace-feed-c` | 机制级实验、同版回放和有证据的局部补丁 |
+| 并排分拣防串扰 | `sorter-overflow` | 联合求解占位库存、预装和布线长度，[设计推理与实测](docs/mechanism-discovery.md) |
 
-首版支持这组固定版本和明确边界的案例。平滑石规划器搜索一到两条串联双炉通道。修改后的目标需要重新求解和回放。
+当前版本支持这组固定版本和明确边界的案例。平滑石规划器搜索一到两条串联双炉通道。修改后的目标需要重新求解和回放。
 
 Early engineering release for Minecraft Java 1.20.1. Plan with the CLI or MCP, replay in a disposable game world, and export the verified Litematica build.
 

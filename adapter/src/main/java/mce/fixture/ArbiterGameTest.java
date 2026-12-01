@@ -84,6 +84,10 @@ public final class ArbiterGameTest implements FabricGameTest {
             ProductionGameTest.replay(test, document, tracePath, fixtureHash);
             return;
         }
+        if (document.has("kind") && "sorter_overflow".equals(document.get("kind").getAsString())) {
+            FilterGameTest.replay(test, document, tracePath, fixtureHash);
+            return;
+        }
         Fixture fixture = JSON.fromJson(document, Fixture.class);
         ServerLevel world = test.getLevel();
         BlockPos origin = test.absolutePos(new BlockPos(2, 6, 2));

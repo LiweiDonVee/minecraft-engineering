@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "order": {
+    "quantity": 12,
+    "deadline_gt": 1700,
+    "max_furnaces": 4
+  },
+  "protocol_sha256": "ec81766cb9c8d5052d16c2b6e911269742e7526747f4ad234d38379e63207e49",
+  "rounds": [
+    [
+      {
+        "id": "merge0-wall",
+        "parent": "double-wall",
+        "edit": "output_route"
+      },
+      {
+        "id": "merge1-wall",
+        "parent": "double-wall",
+        "edit": "output_route"
+      }
+    ]
+  ]
+}

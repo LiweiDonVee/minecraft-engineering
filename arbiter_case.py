@@ -4,7 +4,9 @@ import os
 import shutil
 import subprocess
 import uuid
+from contextlib import nullcontext
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import board
 import evidence
@@ -49,11 +51,25 @@ def gradle_command(gradle):
     return ["bash", str(ADAPTER / "gradlew")]
 
 
-def run_game_test(directory, *, gradle, offline, profile_mods=None, datapack=None):
+def run_game_test(directory, *, gradle, offline, profile_mods=None, datapack=None, temporary_world=False):
+    base = (ADAPTER / "build" / "gametest-runs").resolve()
+    base.relative_to(ADAPTER.resolve())
+    base.mkdir(parents=True, exist_ok=True)
+    context = TemporaryDirectory(dir=base, prefix="iteration-") if temporary_world else nullcontext(base / uuid.uuid4().hex)
+    with context as working_directory:
+        runtime = Path(working_directory).resolve()
+        runtime.relative_to(base)
+        runtime.mkdir(exist_ok=temporary_world)
+        run_in_world(directory, runtime, gradle, offline, profile_mods, datapack)
+        if temporary_world:
+            removed_bytes = sum(path.stat().st_size for path in runtime.rglob("*") if path.is_file())
+    if temporary_world:
+        evidence.write_json(directory / "temporary-world.json", {"removed": not runtime.exists(), "file_bytes": removed_bytes})
+    return runtime
+
+
+def run_in_world(directory, runtime, gradle, offline, profile_mods, datapack):
     # Fabric GameTest 1.20.1 keeps inventories in the saved world directory.
-    run_path = Path("build") / "gametest-runs" / uuid.uuid4().hex
-    runtime = ADAPTER / run_path
-    runtime.mkdir(parents=True)
     (runtime / "server.properties").write_text("level-name=world\n", encoding="utf-8")
     if datapack is not None:
         packs = runtime / "world" / "datapacks"
@@ -62,7 +78,7 @@ def run_game_test(directory, *, gradle, offline, profile_mods=None, datapack=Non
     env = {**os.environ,
            "MCE_FIXTURE": str(directory / "fixture.json"),
            "MCE_TRACE": str(directory / "game.jsonl"),
-           "MCE_RUN_DIR": run_path.as_posix()}
+           "MCE_RUN_DIR": runtime.relative_to(ADAPTER.resolve()).as_posix()}
     env.pop("MCE_PROFILE_MODS", None)
     if profile_mods is not None:
         env["MCE_PROFILE_MODS"] = str(profile_mods)
@@ -78,7 +94,6 @@ def run_game_test(directory, *, gradle, offline, profile_mods=None, datapack=Non
         shutil.copyfile(native_report, directory / "gametest.xml")
     if completed.returncode:
         raise RuntimeError(f"GameTest exited {completed.returncode}. See {directory / 'gametest.log'}")
-    return runtime
 
 
 def validate(directory, *, gradle, offline):
